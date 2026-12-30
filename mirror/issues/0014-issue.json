@@ -1,4 +1,6 @@
 {
+  "number": 14,
+  "is_pr": false,
   "issue": {
     "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/14",
     "repository_url": "https://api.github.com/repos/CharlesPikachu/musicdl",

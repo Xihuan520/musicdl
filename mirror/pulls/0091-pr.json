@@ -1,4 +1,6 @@
 {
+  "number": 91,
+  "is_pr": true,
   "issue": {
     "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/91",
     "repository_url": "https://api.github.com/repos/CharlesPikachu/musicdl",
@@ -279,9 +281,9 @@
         ],
         "forks_count": 1184,
         "forks": 1184,
-        "stargazers_count": 10276,
-        "watchers_count": 10276,
-        "watchers": 10276,
+        "stargazers_count": 10277,
+        "watchers_count": 10277,
+        "watchers": 10277,
         "open_issues_count": 29,
         "open_issues": 29,
         "size": 121162,
@@ -295,7 +297,7 @@
         "has_pull_requests": true,
         "pushed_at": "2026-12-30T02:46:23Z",
         "created_at": "2018-06-26T21:38:42Z",
-        "updated_at": "2026-12-30T16:15:07Z",
+        "updated_at": "2026-12-30T16:30:28Z",
         "allow_forking": true,
         "web_commit_signoff_required": false,
         "pull_request_creation_policy": "all",

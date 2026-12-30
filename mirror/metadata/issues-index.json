@@ -5,6 +5,8 @@
     "state": "closed",
     "created_at": "2018-11-12T03:05:57Z",
     "closed_at": "2018-11-12T03:06:05Z",
+    "updated_at": "2018-11-12T03:06:05Z",
+    "comments": 0,
     "user": {
       "login": "fabriguzden",
       "id": 27593140,
@@ -34,6 +36,8 @@
     "state": "closed",
     "created_at": "2019-02-20T06:52:29Z",
     "closed_at": "2019-03-05T05:15:06Z",
+    "updated_at": "2020-04-16T01:27:39Z",
+    "comments": 0,
     "user": {
       "login": "helaobibi",
       "id": 9067116,
@@ -63,6 +67,8 @@
     "state": "closed",
     "created_at": "2019-04-05T05:28:06Z",
     "closed_at": "2020-04-02T05:16:06Z",
+    "updated_at": "2020-04-16T01:28:01Z",
+    "comments": 0,
     "user": {
       "login": "t880216t",
       "id": 16489708,
@@ -92,6 +98,8 @@
     "state": "closed",
     "created_at": "2019-07-31T10:36:30Z",
     "closed_at": "2022-02-21T07:39:19Z",
+    "updated_at": "2022-02-21T08:53:35Z",
+    "comments": 9,
     "user": {
       "login": "ytx0574",
       "id": 12493700,
@@ -121,6 +129,8 @@
     "state": "closed",
     "created_at": "2019-09-16T02:43:27Z",
     "closed_at": "2019-09-17T03:27:31Z",
+    "updated_at": "2019-09-17T03:27:31Z",
+    "comments": 0,
     "user": {
       "login": "Chilled-ops",
       "id": 54822018,
@@ -150,6 +160,8 @@
     "state": "closed",
     "created_at": "2020-04-14T00:14:31Z",
     "closed_at": "2020-04-16T01:26:52Z",
+    "updated_at": "2020-04-16T01:26:52Z",
+    "comments": 3,
     "user": {
       "login": "luyouyeah",
       "id": 55869430,
@@ -179,6 +191,8 @@
     "state": "closed",
     "created_at": "2020-04-14T04:24:15Z",
     "closed_at": "2021-12-14T08:13:49Z",
+    "updated_at": "2021-12-14T08:13:49Z",
+    "comments": 0,
     "user": {
       "login": "gaohongkui",
       "id": 38203359,
@@ -208,6 +222,8 @@
     "state": "closed",
     "created_at": "2020-09-17T08:09:25Z",
     "closed_at": "2021-12-14T10:50:53Z",
+    "updated_at": "2021-12-14T10:50:53Z",
+    "comments": 1,
     "user": {
       "login": "rnrnrina",
       "id": 24501183,
@@ -237,6 +253,8 @@
     "state": "closed",
     "created_at": "2020-10-03T01:55:49Z",
     "closed_at": "2020-10-16T17:03:55Z",
+    "updated_at": "2020-10-16T17:03:55Z",
+    "comments": 2,
     "user": {
       "login": "gameboyring",
       "id": 42858485,
@@ -266,6 +284,8 @@
     "state": "closed",
     "created_at": "2020-12-26T12:40:35Z",
     "closed_at": "2022-01-06T00:13:35Z",
+    "updated_at": "2022-01-06T00:13:35Z",
+    "comments": 0,
     "user": {
       "login": "karma-sun",
       "id": 11663796,
@@ -295,6 +315,8 @@
     "state": "closed",
     "created_at": "2021-08-05T14:08:16Z",
     "closed_at": "2021-12-14T10:51:04Z",
+    "updated_at": "2021-12-14T10:51:04Z",
+    "comments": 1,
     "user": {
       "login": "chenchen-eng",
       "id": 65439344,
@@ -324,6 +346,8 @@
     "state": "closed",
     "created_at": "2021-08-23T08:10:36Z",
     "closed_at": "2021-12-14T10:51:35Z",
+    "updated_at": "2021-12-14T10:51:35Z",
+    "comments": 0,
     "user": {
       "login": "Vonfry",
       "id": 3413119,
@@ -353,6 +377,8 @@
     "state": "closed",
     "created_at": "2021-12-15T05:14:10Z",
     "closed_at": "2022-01-06T00:13:45Z",
+    "updated_at": "2022-01-06T00:13:45Z",
+    "comments": 2,
     "user": {
       "login": "xiaoxiao12138xiaoxiao",
       "id": 96163076,
@@ -382,6 +408,8 @@
     "state": "closed",
     "created_at": "2022-01-14T10:13:20Z",
     "closed_at": "2022-06-08T08:49:58Z",
+    "updated_at": "2022-06-08T08:49:58Z",
+    "comments": 1,
     "user": {
       "login": "kkleon",
       "id": 12742265,
@@ -411,6 +439,8 @@
     "state": "closed",
     "created_at": "2022-02-08T05:53:45Z",
     "closed_at": "2022-02-08T17:21:13Z",
+    "updated_at": "2022-02-08T17:21:13Z",
+    "comments": 1,
     "user": {
       "login": "DrewdropLife",
       "id": 50581411,
@@ -440,6 +470,8 @@
     "state": "closed",
     "created_at": "2022-03-08T09:03:42Z",
     "closed_at": "2022-03-10T03:44:07Z",
+    "updated_at": "2022-03-10T03:44:08Z",
+    "comments": 2,
     "user": {
       "login": "andfaraway",
       "id": 20471572,
@@ -469,6 +501,8 @@
     "state": "closed",
     "created_at": "2022-04-10T11:15:29Z",
     "closed_at": "2022-04-12T23:09:31Z",
+    "updated_at": "2022-04-12T23:09:31Z",
+    "comments": 2,
     "user": {
       "login": "anonymouswhac",
       "id": 12844646,
@@ -498,6 +532,8 @@
     "state": "closed",
     "created_at": "2022-04-11T03:50:41Z",
     "closed_at": "2022-06-07T01:30:25Z",
+    "updated_at": "2022-06-07T01:30:25Z",
+    "comments": 4,
     "user": {
       "login": "lingr7",
       "id": 37898999,
@@ -527,6 +563,8 @@
     "state": "closed",
     "created_at": "2022-06-10T02:31:09Z",
     "closed_at": "2023-02-18T15:52:53Z",
+    "updated_at": "2023-02-18T15:52:53Z",
+    "comments": 1,
     "user": {
       "login": "linuxbckp",
       "id": 60608216,
@@ -556,6 +594,8 @@
     "state": "closed",
     "created_at": "2022-06-10T02:52:08Z",
     "closed_at": "2022-06-27T16:02:34Z",
+    "updated_at": "2022-06-27T16:02:34Z",
+    "comments": 0,
     "user": {
       "login": "linuxbckp",
       "id": 60608216,
@@ -585,6 +625,8 @@
     "state": "closed",
     "created_at": "2022-08-13T08:27:20Z",
     "closed_at": "2022-08-20T11:59:02Z",
+    "updated_at": "2024-12-19T09:59:20Z",
+    "comments": 1,
     "user": {
       "login": "florinsdistortedvision",
       "id": 97384306,
@@ -614,6 +656,8 @@
     "state": "closed",
     "created_at": "2022-09-13T09:52:26Z",
     "closed_at": "2023-02-14T08:46:31Z",
+    "updated_at": "2023-02-22T13:47:19Z",
+    "comments": 2,
     "user": {
       "login": "Lurito",
       "id": 29276192,
@@ -643,6 +687,8 @@
     "state": "closed",
     "created_at": "2022-09-25T09:44:51Z",
     "closed_at": "2023-02-14T08:46:21Z",
+    "updated_at": "2023-02-14T08:46:21Z",
+    "comments": 1,
     "user": {
       "login": "edwardyeung",
       "id": 8679356,
@@ -672,6 +718,8 @@
     "state": "closed",
     "created_at": "2022-11-06T11:54:26Z",
     "closed_at": "2023-02-14T08:58:07Z",
+    "updated_at": "2023-02-14T08:58:07Z",
+    "comments": 0,
     "user": {
       "login": "00000000002",
       "id": 52356585,
@@ -701,6 +749,8 @@
     "state": "closed",
     "created_at": "2022-11-06T11:56:45Z",
     "closed_at": "2023-02-14T08:57:54Z",
+    "updated_at": "2023-02-14T08:57:54Z",
+    "comments": 0,
     "user": {
       "login": "00000000002",
       "id": 52356585,
@@ -730,6 +780,8 @@
     "state": "closed",
     "created_at": "2023-02-15T01:25:52Z",
     "closed_at": "2023-02-18T07:21:35Z",
+    "updated_at": "2023-02-18T07:21:35Z",
+    "comments": 1,
     "user": {
       "login": "StayBlue",
       "id": 23127866,
@@ -759,6 +811,8 @@
     "state": "closed",
     "created_at": "2023-03-30T06:22:05Z",
     "closed_at": "2025-11-24T15:21:27Z",
+    "updated_at": "2025-11-24T15:21:27Z",
+    "comments": 5,
     "user": {
       "login": "fengshi-cherish",
       "id": 22573687,
@@ -788,6 +842,8 @@
     "state": "closed",
     "created_at": "2023-04-13T03:43:37Z",
     "closed_at": "2025-12-03T00:31:52Z",
+    "updated_at": "2025-12-03T00:31:52Z",
+    "comments": 0,
     "user": {
       "login": "ChanJeunlam",
       "id": 82876040,
@@ -817,6 +873,8 @@
     "state": "closed",
     "created_at": "2023-05-13T16:03:23Z",
     "closed_at": "2025-11-12T15:07:15Z",
+    "updated_at": "2025-11-12T15:07:15Z",
+    "comments": 1,
     "user": {
       "login": "fuyunqin",
       "id": 15812807,
@@ -846,6 +904,8 @@
     "state": "closed",
     "created_at": "2023-08-04T14:30:30Z",
     "closed_at": "2025-11-13T00:50:46Z",
+    "updated_at": "2025-11-13T00:50:46Z",
+    "comments": 5,
     "user": {
       "login": "fengshi-cherish",
       "id": 22573687,
@@ -875,6 +935,8 @@
     "state": "closed",
     "created_at": "2025-11-16T01:30:38Z",
     "closed_at": "2025-11-16T03:07:18Z",
+    "updated_at": "2025-11-16T03:07:18Z",
+    "comments": 1,
     "user": {
       "login": "kimi360",
       "id": 3158007,
@@ -904,6 +966,8 @@
     "state": "closed",
     "created_at": "2025-11-22T15:11:39Z",
     "closed_at": "2025-11-22T15:24:36Z",
+    "updated_at": "2025-11-23T14:54:19Z",
+    "comments": 1,
     "user": {
       "login": "PLDaily",
       "id": 11615211,
@@ -933,6 +997,8 @@
     "state": "closed",
     "created_at": "2025-12-09T16:55:45Z",
     "closed_at": "2025-12-09T16:56:00Z",
+    "updated_at": "2025-12-09T17:03:02Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -962,6 +1028,8 @@
     "state": "closed",
     "created_at": "2025-12-12T04:49:50Z",
     "closed_at": "2025-12-16T10:05:43Z",
+    "updated_at": "2025-12-16T10:05:43Z",
+    "comments": 23,
     "user": {
       "login": "yjlc-pc",
       "id": 135497856,
@@ -991,6 +1059,8 @@
     "state": "closed",
     "created_at": "2026-01-01T07:49:58Z",
     "closed_at": "2026-01-04T14:03:35Z",
+    "updated_at": "2026-01-04T14:03:35Z",
+    "comments": 2,
     "user": {
       "login": "mzhao-tech",
       "id": 216638287,
@@ -1020,6 +1090,8 @@
     "state": "closed",
     "created_at": "2026-01-02T12:10:01Z",
     "closed_at": "2026-01-02T12:14:24Z",
+    "updated_at": "2026-01-02T12:14:24Z",
+    "comments": 0,
     "user": {
       "login": "winteragainst",
       "id": 246418253,
@@ -1049,6 +1121,8 @@
     "state": "closed",
     "created_at": "2026-01-08T03:10:17Z",
     "closed_at": "2026-01-08T03:30:35Z",
+    "updated_at": "2026-01-08T03:49:06Z",
+    "comments": 0,
     "user": {
       "login": "futuristau",
       "id": 253623530,
@@ -1078,6 +1152,8 @@
     "state": "closed",
     "created_at": "2026-01-08T08:55:11Z",
     "closed_at": "2026-01-10T00:24:14Z",
+    "updated_at": "2026-01-10T00:24:14Z",
+    "comments": 0,
     "user": {
       "login": "futuristau",
       "id": 253623530,
@@ -1107,6 +1183,8 @@
     "state": "closed",
     "created_at": "2026-01-22T02:33:40Z",
     "closed_at": "2026-02-10T10:43:04Z",
+    "updated_at": "2026-02-10T16:16:31Z",
+    "comments": 2,
     "user": {
       "login": "maikelasc",
       "id": 51350286,
@@ -1136,6 +1214,8 @@
     "state": "closed",
     "created_at": "2026-01-25T11:12:10Z",
     "closed_at": "2026-01-26T04:59:06Z",
+    "updated_at": "2026-01-26T04:59:06Z",
+    "comments": 3,
     "user": {
       "login": "WangMinLu",
       "id": 65944835,
@@ -1165,6 +1245,8 @@
     "state": "open",
     "created_at": "2026-02-01T17:20:21Z",
     "closed_at": null,
+    "updated_at": "2026-07-06T02:35:06Z",
+    "comments": 1,
     "user": {
       "login": "barracuda156",
       "id": 92015510,
@@ -1194,6 +1276,8 @@
     "state": "open",
     "created_at": "2026-02-08T17:19:24Z",
     "closed_at": null,
+    "updated_at": "2026-12-28T06:30:02Z",
+    "comments": 7,
     "user": {
       "login": "WuhanSy",
       "id": 23512897,
@@ -1223,6 +1307,8 @@
     "state": "closed",
     "created_at": "2026-02-12T03:57:25Z",
     "closed_at": "2026-02-13T10:51:32Z",
+    "updated_at": "2026-02-13T10:51:32Z",
+    "comments": 3,
     "user": {
       "login": "gubinjie",
       "id": 37869445,
@@ -1252,6 +1338,8 @@
     "state": "open",
     "created_at": "2026-02-12T05:05:47Z",
     "closed_at": null,
+    "updated_at": "2026-07-07T12:51:40Z",
+    "comments": 3,
     "user": {
       "login": "youhaoyu159028",
       "id": 123233975,
@@ -1281,6 +1369,8 @@
     "state": "closed",
     "created_at": "2026-02-14T03:25:47Z",
     "closed_at": "2026-02-15T13:22:22Z",
+    "updated_at": "2026-05-13T07:03:45Z",
+    "comments": 2,
     "user": {
       "login": "silv3rarr0w",
       "id": 87897257,
@@ -1310,6 +1400,8 @@
     "state": "closed",
     "created_at": "2026-02-21T12:17:29Z",
     "closed_at": "2026-02-21T16:40:07Z",
+    "updated_at": "2026-02-22T06:54:19Z",
+    "comments": 1,
     "user": {
       "login": "S-1-5-21-1726115125-1917",
       "id": 218365123,
@@ -1339,6 +1431,8 @@
     "state": "closed",
     "created_at": "2026-03-05T23:21:38Z",
     "closed_at": "2026-03-06T08:03:50Z",
+    "updated_at": "2026-03-06T08:04:01Z",
+    "comments": 1,
     "user": {
       "login": "dependabot[bot]",
       "id": 49699333,
@@ -1368,6 +1462,8 @@
     "state": "closed",
     "created_at": "2026-03-08T12:43:20Z",
     "closed_at": "2026-03-12T03:05:13Z",
+    "updated_at": "2026-03-12T03:05:13Z",
+    "comments": 2,
     "user": {
       "login": "zentibel2",
       "id": 266404672,
@@ -1397,6 +1493,8 @@
     "state": "closed",
     "created_at": "2026-03-19T08:33:52Z",
     "closed_at": "2026-06-07T11:07:22Z",
+    "updated_at": "2026-06-07T11:07:22Z",
+    "comments": 2,
     "user": {
       "login": "VoidVampire",
       "id": 91168864,
@@ -1426,6 +1524,8 @@
     "state": "closed",
     "created_at": "2026-03-23T09:01:44Z",
     "closed_at": "2026-03-25T01:58:33Z",
+    "updated_at": "2026-03-25T01:58:33Z",
+    "comments": 1,
     "user": {
       "login": "YOUKNOWWHOOO",
       "id": 39236267,
@@ -1455,6 +1555,8 @@
     "state": "closed",
     "created_at": "2026-03-26T08:28:06Z",
     "closed_at": "2026-03-31T03:55:47Z",
+    "updated_at": "2026-03-31T03:55:47Z",
+    "comments": 1,
     "user": {
       "login": "MillionDreamQAQ",
       "id": 122001209,
@@ -1484,6 +1586,8 @@
     "state": "closed",
     "created_at": "2026-03-30T17:21:32Z",
     "closed_at": "2026-05-14T15:11:00Z",
+    "updated_at": "2026-05-14T15:11:00Z",
+    "comments": 0,
     "user": {
       "login": "gaoyifan",
       "id": 5450996,
@@ -1513,6 +1617,8 @@
     "state": "closed",
     "created_at": "2026-04-12T10:16:45Z",
     "closed_at": "2026-05-01T15:00:46Z",
+    "updated_at": "2026-05-10T13:32:56Z",
+    "comments": 4,
     "user": {
       "login": "Luciorbus-Forint",
       "id": 192327985,
@@ -1542,6 +1648,8 @@
     "state": "closed",
     "created_at": "2026-04-15T12:43:33Z",
     "closed_at": "2026-04-15T12:43:49Z",
+    "updated_at": "2026-04-15T12:43:50Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -1571,6 +1679,8 @@
     "state": "closed",
     "created_at": "2026-04-15T15:43:16Z",
     "closed_at": "2026-04-15T15:43:32Z",
+    "updated_at": "2026-04-15T15:43:32Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -1600,6 +1710,8 @@
     "state": "closed",
     "created_at": "2026-04-15T17:21:40Z",
     "closed_at": "2026-04-15T17:21:55Z",
+    "updated_at": "2026-04-15T17:21:55Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -1629,6 +1741,8 @@
     "state": "closed",
     "created_at": "2026-04-16T10:18:11Z",
     "closed_at": "2026-04-16T10:18:21Z",
+    "updated_at": "2026-04-16T10:18:21Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -1658,6 +1772,8 @@
     "state": "closed",
     "created_at": "2026-04-16T16:03:53Z",
     "closed_at": "2026-04-16T16:04:03Z",
+    "updated_at": "2026-04-16T16:05:11Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -1687,6 +1803,8 @@
     "state": "closed",
     "created_at": "2026-04-22T10:08:23Z",
     "closed_at": "2026-04-23T11:44:34Z",
+    "updated_at": "2026-04-23T11:44:32Z",
+    "comments": 3,
     "user": {
       "login": "ihezebin",
       "id": 36706912,
@@ -1716,6 +1834,8 @@
     "state": "closed",
     "created_at": "2026-05-10T13:19:39Z",
     "closed_at": "2026-05-11T05:05:18Z",
+    "updated_at": "2026-05-25T18:17:32Z",
+    "comments": 4,
     "user": {
       "login": "mebyan",
       "id": 51392539,
@@ -1745,6 +1865,8 @@
     "state": "closed",
     "created_at": "2026-05-11T11:31:01Z",
     "closed_at": "2026-05-20T17:50:37Z",
+    "updated_at": "2026-05-20T17:50:37Z",
+    "comments": 2,
     "user": {
       "login": "muheilian",
       "id": 190012515,
@@ -1774,6 +1896,8 @@
     "state": "closed",
     "created_at": "2026-05-13T01:52:53Z",
     "closed_at": "2026-05-13T07:34:10Z",
+    "updated_at": "2026-05-13T07:34:19Z",
+    "comments": 1,
     "user": {
       "login": "dependabot[bot]",
       "id": 49699333,
@@ -1803,6 +1927,8 @@
     "state": "closed",
     "created_at": "2026-05-13T17:11:20Z",
     "closed_at": "2026-05-13T17:15:16Z",
+    "updated_at": "2026-05-13T17:15:16Z",
+    "comments": 1,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -1832,6 +1958,8 @@
     "state": "closed",
     "created_at": "2026-05-14T02:17:29Z",
     "closed_at": "2026-05-14T18:09:27Z",
+    "updated_at": "2026-05-14T18:09:27Z",
+    "comments": 1,
     "user": {
       "login": "CreateTheWorld123",
       "id": 258541065,
@@ -1861,6 +1989,8 @@
     "state": "closed",
     "created_at": "2026-05-14T13:43:16Z",
     "closed_at": "2026-06-07T11:07:30Z",
+    "updated_at": "2026-06-07T11:07:30Z",
+    "comments": 1,
     "user": {
       "login": "CreateTheWorld123",
       "id": 258541065,
@@ -1890,6 +2020,8 @@
     "state": "closed",
     "created_at": "2026-05-17T03:40:41Z",
     "closed_at": "2026-05-17T03:46:05Z",
+    "updated_at": "2026-05-17T03:46:05Z",
+    "comments": 0,
     "user": {
       "login": "Type-Cargeing",
       "id": 69507615,
@@ -1919,6 +2051,8 @@
     "state": "closed",
     "created_at": "2026-05-17T07:50:07Z",
     "closed_at": "2026-05-20T17:50:22Z",
+    "updated_at": "2026-05-20T17:50:22Z",
+    "comments": 2,
     "user": {
       "login": "CreateTheWorld123",
       "id": 258541065,
@@ -1948,6 +2082,8 @@
     "state": "closed",
     "created_at": "2026-05-18T07:09:16Z",
     "closed_at": "2026-06-07T11:07:46Z",
+    "updated_at": "2026-06-07T11:07:46Z",
+    "comments": 2,
     "user": {
       "login": "chen1084",
       "id": 51431641,
@@ -1977,6 +2113,8 @@
     "state": "closed",
     "created_at": "2026-05-24T02:07:00Z",
     "closed_at": "2026-08-30T19:34:43Z",
+    "updated_at": "2026-08-30T19:34:43Z",
+    "comments": 3,
     "user": {
       "login": "D-mawl",
       "id": 15843626,
@@ -2006,6 +2144,8 @@
     "state": "closed",
     "created_at": "2026-05-25T12:46:30Z",
     "closed_at": "2026-05-25T13:09:02Z",
+    "updated_at": "2026-05-25T13:09:02Z",
+    "comments": 1,
     "user": {
       "login": "CreateTheWorld123",
       "id": 258541065,
@@ -2035,6 +2175,8 @@
     "state": "closed",
     "created_at": "2026-06-13T14:12:22Z",
     "closed_at": "2026-06-16T08:46:00Z",
+    "updated_at": "2026-06-16T08:46:00Z",
+    "comments": 3,
     "user": {
       "login": "jackfish0405",
       "id": 53333879,
@@ -2064,6 +2206,8 @@
     "state": "open",
     "created_at": "2026-06-20T02:41:02Z",
     "closed_at": null,
+    "updated_at": "2026-07-10T04:00:38Z",
+    "comments": 5,
     "user": {
       "login": "windbullet",
       "id": 47932422,
@@ -2093,6 +2237,8 @@
     "state": "closed",
     "created_at": "2026-06-29T02:34:41Z",
     "closed_at": "2026-06-29T14:35:14Z",
+    "updated_at": "2026-06-29T14:35:15Z",
+    "comments": 2,
     "user": {
       "login": "2361391426",
       "id": 128006256,
@@ -2122,6 +2268,8 @@
     "state": "open",
     "created_at": "2026-06-30T04:50:26Z",
     "closed_at": null,
+    "updated_at": "2026-06-30T04:51:26Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -2151,6 +2299,8 @@
     "state": "closed",
     "created_at": "2026-07-07T12:41:33Z",
     "closed_at": "2026-07-08T18:30:47Z",
+    "updated_at": "2026-07-08T18:30:47Z",
+    "comments": 4,
     "user": {
       "login": "RudolfAnthony",
       "id": 161212578,
@@ -2180,6 +2330,8 @@
     "state": "closed",
     "created_at": "2026-07-07T19:37:34Z",
     "closed_at": "2026-07-07T19:37:44Z",
+    "updated_at": "2026-07-08T14:33:37Z",
+    "comments": 0,
     "user": {
       "login": "CharlesPikachu",
       "id": 36195560,
@@ -2209,6 +2361,8 @@
     "state": "closed",
     "created_at": "2026-07-10T05:15:52Z",
     "closed_at": "2026-09-23T02:19:45Z",
+    "updated_at": "2026-09-23T02:19:45Z",
+    "comments": 3,
     "user": {
       "login": "RudolfAnthony",
       "id": 161212578,
@@ -2238,6 +2392,8 @@
     "state": "closed",
     "created_at": "2026-07-10T05:36:05Z",
     "closed_at": "2026-09-23T02:19:45Z",
+    "updated_at": "2026-09-23T02:19:45Z",
+    "comments": 2,
     "user": {
       "login": "RudolfAnthony",
       "id": 161212578,
@@ -2267,6 +2423,8 @@
     "state": "closed",
     "created_at": "2026-07-22T06:29:19Z",
     "closed_at": "2026-07-25T02:18:18Z",
+    "updated_at": "2026-07-25T02:18:18Z",
+    "comments": 2,
     "user": {
       "login": "yugege-py",
       "id": 289858836,
@@ -2296,6 +2454,8 @@
     "state": "closed",
     "created_at": "2026-07-26T14:34:50Z",
     "closed_at": "2026-07-26T16:30:23Z",
+    "updated_at": "2026-11-08T16:09:41Z",
+    "comments": 1,
     "user": {
       "login": "GallantTarry",
       "id": 273009220,
@@ -2325,6 +2485,8 @@
     "state": "closed",
     "created_at": "2026-07-26T14:53:36Z",
     "closed_at": "2026-07-26T16:30:31Z",
+    "updated_at": "2026-11-08T16:09:22Z",
+    "comments": 1,
     "user": {
       "login": "GallantTarry",
       "id": 273009220,
@@ -2354,6 +2516,8 @@
     "state": "closed",
     "created_at": "2026-07-29T16:39:09Z",
     "closed_at": "2026-09-01T08:50:10Z",
+    "updated_at": "2026-09-01T08:50:10Z",
+    "comments": 1,
     "user": {
       "login": "CreateTheWorld123",
       "id": 258541065,
@@ -2383,6 +2547,8 @@
     "state": "closed",
     "created_at": "2026-07-30T13:06:16Z",
     "closed_at": "2026-07-30T16:41:16Z",
+    "updated_at": "2026-07-30T16:41:16Z",
+    "comments": 2,
     "user": {
       "login": "dejavu-China",
       "id": 64800459,
@@ -2412,6 +2578,8 @@
     "state": "closed",
     "created_at": "2026-08-09T15:18:02Z",
     "closed_at": "2026-09-07T06:41:07Z",
+    "updated_at": "2026-09-07T09:21:43Z",
+    "comments": 2,
     "user": {
       "login": "EdricStrongshield",
       "id": 143368612,
@@ -2441,6 +2609,8 @@
     "state": "open",
     "created_at": "2026-08-13T08:29:11Z",
     "closed_at": null,
+    "updated_at": "2026-08-13T08:33:31Z",
+    "comments": 1,
     "user": {
       "login": "kmulemg",
       "id": 47597752,
@@ -2470,6 +2640,8 @@
     "state": "closed",
     "created_at": "2026-08-13T08:44:18Z",
     "closed_at": "2026-09-23T02:19:44Z",
+    "updated_at": "2026-09-23T02:19:44Z",
+    "comments": 3,
     "user": {
       "login": "kmulemg",
       "id": 47597752,
@@ -2499,6 +2671,8 @@
     "state": "open",
     "created_at": "2026-08-18T07:08:39Z",
     "closed_at": null,
+    "updated_at": "2026-08-18T09:58:18Z",
+    "comments": 0,
     "user": {
       "login": "kmulemg",
       "id": 47597752,
@@ -2528,6 +2702,8 @@
     "state": "open",
     "created_at": "2026-08-24T02:42:25Z",
     "closed_at": null,
+    "updated_at": "2026-08-24T02:45:43Z",
+    "comments": 1,
     "user": {
       "login": "3377",
       "id": 15319161,
@@ -2557,6 +2733,8 @@
     "state": "open",
     "created_at": "2026-08-26T14:22:03Z",
     "closed_at": null,
+    "updated_at": "2026-08-26T15:07:08Z",
+    "comments": 2,
     "user": {
       "login": "ybz21",
       "id": 3993091,
@@ -2586,6 +2764,8 @@
     "state": "closed",
     "created_at": "2026-08-26T14:22:52Z",
     "closed_at": "2026-08-30T19:33:23Z",
+    "updated_at": "2026-08-30T19:33:23Z",
+    "comments": 0,
     "user": {
       "login": "ybz21",
       "id": 3993091,
@@ -2615,6 +2795,8 @@
     "state": "closed",
     "created_at": "2026-09-07T09:04:47Z",
     "closed_at": "2026-10-11T17:15:20Z",
+    "updated_at": "2026-10-11T17:15:20Z",
+    "comments": 1,
     "user": {
       "login": "QYZX",
       "id": 18007823,
@@ -2644,6 +2826,8 @@
     "state": "open",
     "created_at": "2026-09-20T08:57:39Z",
     "closed_at": null,
+    "updated_at": "2026-09-20T23:46:07Z",
+    "comments": 2,
     "user": {
       "login": "fuhg344",
       "id": 61289275,
@@ -2673,6 +2857,8 @@
     "state": "open",
     "created_at": "2026-09-22T02:03:53Z",
     "closed_at": null,
+    "updated_at": "2026-09-22T02:13:45Z",
+    "comments": 1,
     "user": {
       "login": "xuming0315",
       "id": 172456166,
@@ -2702,6 +2888,8 @@
     "state": "open",
     "created_at": "2026-09-22T02:14:09Z",
     "closed_at": null,
+    "updated_at": "2026-10-29T07:16:29Z",
+    "comments": 3,
     "user": {
       "login": "xuming0315",
       "id": 172456166,
@@ -2731,6 +2919,8 @@
     "state": "open",
     "created_at": "2026-09-26T18:37:12Z",
     "closed_at": null,
+    "updated_at": "2026-09-26T18:52:54Z",
+    "comments": 1,
     "user": {
       "login": "VoidVampire",
       "id": 91168864,
@@ -2760,6 +2950,8 @@
     "state": "closed",
     "created_at": "2026-10-13T00:27:48Z",
     "closed_at": "2026-11-19T18:27:29Z",
+    "updated_at": "2026-11-19T18:31:29Z",
+    "comments": 4,
     "user": {
       "login": "antraverse",
       "id": 129586825,
@@ -2789,6 +2981,8 @@
     "state": "closed",
     "created_at": "2026-10-16T06:11:23Z",
     "closed_at": "2026-10-21T14:44:29Z",
+    "updated_at": "2026-10-21T14:44:29Z",
+    "comments": 0,
     "user": {
       "login": "carfeii",
       "id": 277509339,
@@ -2818,6 +3012,8 @@
     "state": "closed",
     "created_at": "2026-10-16T06:11:45Z",
     "closed_at": "2026-10-21T14:44:18Z",
+    "updated_at": "2026-10-21T14:44:24Z",
+    "comments": 1,
     "user": {
       "login": "carfeii",
       "id": 277509339,
@@ -2847,6 +3043,8 @@
     "state": "closed",
     "created_at": "2026-10-21T14:11:41Z",
     "closed_at": "2026-11-15T17:50:53Z",
+    "updated_at": "2026-11-15T17:50:54Z",
+    "comments": 2,
     "user": {
       "login": "georgeghl",
       "id": 81459023,
@@ -2876,6 +3074,8 @@
     "state": "open",
     "created_at": "2026-11-02T05:29:43Z",
     "closed_at": null,
+    "updated_at": "2026-11-02T05:30:38Z",
+    "comments": 1,
     "user": {
       "login": "dib109",
       "id": 124699094,
@@ -2905,6 +3105,8 @@
     "state": "closed",
     "created_at": "2026-11-04T13:07:51Z",
     "closed_at": "2026-12-27T10:08:25Z",
+    "updated_at": "2026-12-27T10:08:25Z",
+    "comments": 1,
     "user": {
       "login": "doubleyr",
       "id": 64177926,
@@ -2934,6 +3136,8 @@
     "state": "open",
     "created_at": "2026-11-07T14:30:54Z",
     "closed_at": null,
+    "updated_at": "2026-11-16T07:55:08Z",
+    "comments": 2,
     "user": {
       "login": "eyeopener-180",
       "id": 178668613,
@@ -2963,6 +3167,8 @@
     "state": "open",
     "created_at": "2026-11-24T07:01:46Z",
     "closed_at": null,
+    "updated_at": "2026-11-24T07:02:35Z",
+    "comments": 1,
     "user": {
       "login": "edbljl",
       "id": 47103554,
@@ -2992,6 +3198,8 @@
     "state": "open",
     "created_at": "2026-11-25T14:19:01Z",
     "closed_at": null,
+    "updated_at": "2026-11-25T14:19:55Z",
+    "comments": 1,
     "user": {
       "login": "Rockyest",
       "id": 180847861,
@@ -3021,6 +3229,8 @@
     "state": "open",
     "created_at": "2026-12-03T11:01:26Z",
     "closed_at": null,
+    "updated_at": "2026-12-06T05:44:53Z",
+    "comments": 2,
     "user": {
       "login": "alinihao",
       "id": 67794844,
@@ -3050,6 +3260,8 @@
     "state": "open",
     "created_at": "2026-12-08T03:17:15Z",
     "closed_at": null,
+    "updated_at": "2026-12-08T07:15:48Z",
+    "comments": 1,
     "user": {
       "login": "splwany",
       "id": 22269206,
@@ -3079,6 +3291,8 @@
     "state": "open",
     "created_at": "2026-12-08T03:44:28Z",
     "closed_at": null,
+    "updated_at": "2026-12-08T03:44:28Z",
+    "comments": 0,
     "user": {
       "login": "CJstate",
       "id": 142857225,
@@ -3108,6 +3322,8 @@
     "state": "closed",
     "created_at": "2026-12-08T12:14:40Z",
     "closed_at": "2026-12-08T12:16:12Z",
+    "updated_at": "2026-12-08T12:16:12Z",
+    "comments": 1,
     "user": {
       "login": "zzw-198908",
       "id": 103891517,
@@ -3137,6 +3353,8 @@
     "state": "open",
     "created_at": "2026-12-09T00:21:32Z",
     "closed_at": null,
+    "updated_at": "2026-12-09T00:21:32Z",
+    "comments": 0,
     "user": {
       "login": "BBQ4ever",
       "id": 25426968,
@@ -3166,6 +3384,8 @@
     "state": "open",
     "created_at": "2026-12-12T08:10:05Z",
     "closed_at": null,
+    "updated_at": "2026-12-12T08:10:05Z",
+    "comments": 0,
     "user": {
       "login": "CJstate",
       "id": 142857225,
@@ -3195,6 +3415,8 @@
     "state": "open",
     "created_at": "2026-12-12T16:01:39Z",
     "closed_at": null,
+    "updated_at": "2026-12-12T16:02:26Z",
+    "comments": 1,
     "user": {
       "login": "zccheng-ai",
       "id": 337207083,
@@ -3224,6 +3446,8 @@
     "state": "open",
     "created_at": "2026-12-13T06:33:28Z",
     "closed_at": null,
+    "updated_at": "2026-12-13T11:07:14Z",
+    "comments": 3,
     "user": {
       "login": "stromjock",
       "id": 192491840,
@@ -3253,6 +3477,8 @@
     "state": "open",
     "created_at": "2026-12-14T06:12:23Z",
     "closed_at": null,
+    "updated_at": "2026-12-14T06:13:03Z",
+    "comments": 0,
     "user": {
       "login": "GabeChain",
       "id": 26055184,
@@ -3282,6 +3508,8 @@
     "state": "open",
     "created_at": "2026-12-15T15:53:06Z",
     "closed_at": null,
+    "updated_at": "2026-12-15T15:53:06Z",
+    "comments": 0,
     "user": {
       "login": "benmirel",
       "id": 125531317,
@@ -3311,6 +3539,8 @@
     "state": "open",
     "created_at": "2026-12-26T06:56:16Z",
     "closed_at": null,
+    "updated_at": "2026-12-26T06:56:16Z",
+    "comments": 0,
     "user": {
       "login": "inkCrazy",
       "id": 12253453,
@@ -3340,6 +3570,8 @@
     "state": "open",
     "created_at": "2026-12-26T06:56:41Z",
     "closed_at": null,
+    "updated_at": "2026-12-26T06:56:41Z",
+    "comments": 0,
     "user": {
       "login": "inkCrazy",
       "id": 12253453,
@@ -3369,6 +3601,8 @@
     "state": "open",
     "created_at": "2026-12-26T06:56:44Z",
     "closed_at": null,
+    "updated_at": "2026-12-26T06:56:44Z",
+    "comments": 0,
     "user": {
       "login": "inkCrazy",
       "id": 12253453,
@@ -3398,6 +3632,8 @@
     "state": "closed",
     "created_at": "2026-12-28T16:17:02Z",
     "closed_at": "2026-12-28T16:22:37Z",
+    "updated_at": "2026-12-28T16:22:37Z",
+    "comments": 2,
     "user": {
       "login": "ucxn",
       "id": 175325443,
@@ -3427,6 +3663,8 @@
     "state": "closed",
     "created_at": "2026-12-30T01:36:45Z",
     "closed_at": "2026-12-30T02:46:24Z",
+    "updated_at": "2026-12-30T02:46:24Z",
+    "comments": 2,
     "user": {
       "login": "liuran001",
       "id": 32791471,

@@ -42,3 +42,38 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 本仓库为开源项目的只读镜像与离线归档，许可证与版权归原作者所有，详见上游 `LICENSE`。
 - 镜像新增的提交仅包含 `mirror/` 归档数据、`MIRROR.md` 与自动化脚本，不修改上游源码历史。
 - 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
+
+---
+
+## 复核记录与已知差异（2026-12-31 二次全量复核）
+
+复核方式：`git ls-remote` 对上游/本仓库逐引用比对 + GitHub REST API 读取 Release 与线程计数 + `git diff` 检查是否改动上游文件。
+
+| 复核项 | 结果 |
+|---|---|
+| 上游源码是否被改动 | `git diff --name-status 00aa00a..HEAD` 全部为 `A`（新增），无 `M`/`D`，`musicdl/ docs/ examples/ scripts/ mcp/ setup.py README.md` 零改动 |
+| 分支 | 44 个（`master` + `pr/N` 39 个 + `pr/N-merge` 4 个，对应 43 条上游 PR 引用） |
+| PR 引用 SHA 比对 | 43 / 43 完全一致（含合并引用被上游重新生成后的最新值） |
+| 标签 | `clitools`（上游同名标签）+ `mirror-archive-20261230`（本仓库归档用） |
+| Issue / PR 线程 | 87 / 32，合计 119，逐条评论 188 条 |
+| `clitools` Release | 11 个附件：上游 5 个原始附件（字节数与上游 API 一致）+ 6 个离线归档 |
+| `mirror-archive-20261230` | 215 个附件：PyPI 历史发行包 106 个版本 × (whl + tar.gz) = 212，另加 2 份全引用 bundle、2 份元数据包、SHA256SUMS |
+| Issue/PR 正文内附件 | 40 条，落盘在 `mirror/attachments/`，清单 `manifest.jsonl` |
+| 抓取失败项 | 1 条（`events` 翻页 422，GitHub 硬限制），见 `mirror/metadata/failures.jsonl` |
+
+### 已知差异（均未做任何编造填充）
+
+1. **Issue 评论计数与可取回条数不等**：`#13`（计数 2 / 可取回 1）、`#36`（23 / 19）、`#37`（2 / 1）。`issues/{n}/timeline` 同样只返回可取回条数，差额为上游已删除或隐藏的评论，GitHub 计数保留原值。
+2. **PR review 总数无法用 REST 计数**：PR 对象不返回 review 总数，归档以实际取回的 review 列表为准。
+3. **上游 Wiki 为空**：`musicdl.wiki.git` 不存在（仓库开启 wiki 但从未建页面）。
+4. **事件流上限**：`/events` 翻页超过 3 页返回 422，仅能取最近 300 条，已如实记录。
+5. **`master` 顶端为纯文档提交**：上游 `00aa00a` 之上只追加说明、归档与脚本；`musicdl-upstream-bare-*.tar.gz`、`musicdl-all-refs-*.bundle` 保持上游原样（其中 `master` 仍为 `00aa00a`）。
+6. **7 条 `refs/pull/N/merge` 被上游重新生成**（#120、#123、#127、#128、#130、#131、#132），已按最新 SHA 强制同步对应 `pr/N-merge` 分支——只更新指针，未删除分支。
+7. **线程未重建为 Issue**：GitHub 无法保留原编号与时间戳重建，全部线程以 JSON 归档，`mirror/INDEX.md` 为总览表（上一版索引保留在 `mirror/INDEX.prev.md`）。
+
+### 两套脚本并存
+
+- `mirror/scripts/`：归档主流程（`run.sh`、`mirror.py`、`git_sync.sh`，含附件抓取、PyPI 补档、Release 同步）。
+- `mirror-scripts/`：手工六阶段脚本（01 克隆推送 → 02 附件续传 → 03 归档 → 04 校验补抓 → 05 打包 → 06 发版），可单独重跑任一阶段。
+
+两套均为幂等、只增不删：附件上传统一 `--clobber`（同名覆盖、异名保留），没有删除过任何历史附件或分支。

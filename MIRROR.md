@@ -74,6 +74,8 @@ cd musicdl && git branch -a && git tag
 7. **`master` 顶端多一个纯文档提交**：上游原始提交 `00aa00a` 之上追加了本镜像的说明/归档/脚本提交（只新增文件，不改上游任何源码行）。`musicdl-upstream-bare-*.tar.gz` 与 `musicdl-all-refs-*.bundle` **保持上游原样**，其中 `master` 仍指向 `00aa00a`。
 8. **PR 的 `merge` 引用会被上游重新生成**：首次镜像时有 7 条 `refs/pull/N/merge`（#120、#123、#127、#128、#130、#131、#132）在上游被重新生成、哈希已变，已按最新哈希强制同步到 `pr/N-merge` 分支；其余 36 条 head/merge 引用与上游 SHA 一一相同。这是镜像过程中的正常同步（分支未删除，只更新指针）。
 
+9. **上游 Issue/PR 未在本仓库重建为 Issue**：GitHub 无法保留原编号与时间戳重建，故全部 119 条线程以 `mirror/issues`、`mirror/pulls` 的原始 JSON（含编号、标题、正文、标签、状态、逐条评论、review、改动文件、提交列表）离线归档，`mirror/INDEX.md` 提供总览表。
+
 ## 五、许可与署名
 
 上游仓库 LICENSE 为 `NOASSERTION`（仓库内 `LICENSE` 文件原样保留），版权与署名归原作者 CharlesPikachu 及贡献者所有。本镜像仅作存档与可复现分发，不改变任何原始署名与许可声明。

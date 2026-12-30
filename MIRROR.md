@@ -71,6 +71,8 @@ cd musicdl && git branch -a && git tag
 4. **事件流（events）仅 300 条**：GitHub 对 `/events` 翻页有 422 限制，最多拿到最近 300 条，已如实记录在 `mirror/metadata/events-recent.json`。
 5. 本仓库为**只读镜像**，未在上游开 Issue/PR，也未删除任何上游内容；新增内容仅为本说明、归档目录与脚本。
 6. 未迁移的内容：GitHub Actions 运行历史、Packages、Discussions（上游未启用）、fork 网络。
+7. **`master` 顶端多一个纯文档提交**：上游原始提交 `00aa00a` 之上追加了本镜像的说明/归档/脚本提交（只新增文件，不改上游任何源码行）。`musicdl-upstream-bare-*.tar.gz` 与 `musicdl-all-refs-*.bundle` **保持上游原样**，其中 `master` 仍指向 `00aa00a`。
+8. **PR 的 `merge` 引用会被上游重新生成**：首次镜像时有 7 条 `refs/pull/N/merge`（#120、#123、#127、#128、#130、#131、#132）在上游被重新生成、哈希已变，已按最新哈希强制同步到 `pr/N-merge` 分支；其余 36 条 head/merge 引用与上游 SHA 一一相同。这是镜像过程中的正常同步（分支未删除，只更新指针）。
 
 ## 五、许可与署名
 

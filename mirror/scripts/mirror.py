@@ -289,7 +289,10 @@ def cmd_images(cfg):
             urls[m.group(1).split()[0]] = str(jf.relative_to(root))
         for m in URL_RE.finditer(text):
             u = m.group(0).rstrip(".,;:")
-            p = urlparse(u)
+            try:
+                p = urlparse(u)
+            except ValueError:
+                continue
             if p.netloc in IMAGE_HOSTS and p.path.lower().endswith(IMG_EXT):
                 urls.setdefault(u, str(jf.relative_to(root)))
 
@@ -720,7 +723,7 @@ def main():
         "assets": d / "assets",
         "source": d / "source",
         "archive": d / "archive",
-        "attach": d / "attachments",
+        "attach": d / "work" / "mirror" / "attachments",
     }
     {"meta": cmd_meta, "images": cmd_images, "docs": cmd_docs,
      "releases": cmd_releases, "archive": cmd_archive}[args.stage](cfg)

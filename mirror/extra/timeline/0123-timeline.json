@@ -1,0 +1,38 @@
+[
+  {
+    "sha": "6b114e2c0312a23f58fe22932b9266b1fd42ad71",
+    "node_id": "C_kwDOCEXdhtoAKDZiMTE0ZTJjMDMxMmEyM2Y1OGZlMjI5MzJiOTI2NmIxZmQ0MmFkNzE",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/6b114e2c0312a23f58fe22932b9266b1fd42ad71",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/6b114e2c0312a23f58fe22932b9266b1fd42ad71",
+    "author": {
+      "name": "BBQ4ever",
+      "email": "25426968+BBQ4ever@users.noreply.github.com",
+      "date": "2026-12-09T00:21:15Z"
+    },
+    "committer": {
+      "name": "BBQ4ever",
+      "email": "25426968+BBQ4ever@users.noreply.github.com",
+      "date": "2026-12-09T00:21:15Z"
+    },
+    "tree": {
+      "sha": "e8b0582042146763e2842075b5feea5be69ad5f4",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/e8b0582042146763e2842075b5feea5be69ad5f4"
+    },
+    "message": "Fix TwoT58 mojibake and web player sources returning 0 results\n\n- twot58: use the site's declared UTF-8 instead of apparent_encoding,\n  which sometimes guesses ptcp154 and garbles Chinese song names.\n- web player example: retry _search() without progress_id when a client\n  does not accept it, instead of silently swallowing the TypeError.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_013beHrknTsFQTdwECAhhAb5\nClaude-Code-Session-Id: 76c4e88d-bd11-4ca2-bdd4-65ed90a9d46f",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

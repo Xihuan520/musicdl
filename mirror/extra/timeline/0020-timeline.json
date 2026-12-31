@@ -1,0 +1,102 @@
+[
+  {
+    "sha": "054e229bc4210daca46651a44c4822904b4ec898",
+    "node_id": "C_kwDOCEXdhtoAKDA1NGUyMjliYzQyMTBkYWNhNDY2NTFhNDRjNDgyMjkwNGI0ZWM4OTg",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/054e229bc4210daca46651a44c4822904b4ec898",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/054e229bc4210daca46651a44c4822904b4ec898",
+    "author": {
+      "name": "Linux编程科普",
+      "email": "60608216+linuxbckp@users.noreply.github.com",
+      "date": "2022-06-10T02:51:42Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2022-06-10T02:51:42Z"
+    },
+    "tree": {
+      "sha": "27a4406748b1a122c09a17ef8c4eb2126adf1520",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/27a4406748b1a122c09a17ef8c4eb2126adf1520"
+    },
+    "message": "fix bug #19",
+    "parents": [
+      {
+        "sha": "92567f4b1bed1838460dc0f1e70f42dadaf47cca",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/92567f4b1bed1838460dc0f1e70f42dadaf47cca",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/92567f4b1bed1838460dc0f1e70f42dadaf47cca"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJiorG+CRBK7hj4Ov3rIwAAXFcIAKXsZFGS1WpA6fPZnhqPZINK\nnn646q4r68ELxkp9fwsVxqTwCQu4WtS83wb2bQUesb+jJIWPthAK2ut29lLpSKBQ\ne8iiydhvsg/GjHA6dMz8ho8vOuUVT4Lssosm1AuSVSA1Q+Wa0fhPIXTkKcOL0Jbz\nkUfXWDirSuToWz26CgwclXtL+o4hN2dgcQJSVUv9R8/oYuMg+vziF2ltMkv3iY0q\nJXQtnFJ2ynjl658CkKq3h3wnHAx7pJwv22dPjn4t1JTbq9U02bNJu9UJ0rJ8v1ij\nR3BoUVnTkdiGwkyqYJH19WNY+pp9U/TmxmXcoBWGMS+ihio17bpiMU68D6hVlF8=\n=yRjf\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 27a4406748b1a122c09a17ef8c4eb2126adf1520\nparent 92567f4b1bed1838460dc0f1e70f42dadaf47cca\nauthor Linux编程科普 <60608216+linuxbckp@users.noreply.github.com> 1654829502 +0800\ncommitter GitHub <noreply@github.com> 1654829502 +0800\n\nfix bug #19",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 6886612849,
+    "node_id": "CE_lADOCEXdhs5Lg_kGzwAAAAGaeV9x",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/6886612849",
+    "actor": {
+      "login": "CharlesPikachu",
+      "id": 36195560,
+      "node_id": "MDQ6VXNlcjM2MTk1NTYw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36195560?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CharlesPikachu",
+      "html_url": "https://github.com/CharlesPikachu",
+      "followers_url": "https://api.github.com/users/CharlesPikachu/followers",
+      "following_url": "https://api.github.com/users/CharlesPikachu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CharlesPikachu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CharlesPikachu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CharlesPikachu/subscriptions",
+      "organizations_url": "https://api.github.com/users/CharlesPikachu/orgs",
+      "repos_url": "https://api.github.com/users/CharlesPikachu/repos",
+      "events_url": "https://api.github.com/users/CharlesPikachu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CharlesPikachu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2022-06-27T16:02:34Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 29201902683,
+    "node_id": "REFE_lADOCEXdhs5Lg_kGzwAAAAbMkaxb",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/29201902683",
+    "actor": {
+      "login": "jndavidz",
+      "id": 11487031,
+      "node_id": "MDQ6VXNlcjExNDg3MDMx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11487031?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jndavidz",
+      "html_url": "https://github.com/jndavidz",
+      "followers_url": "https://api.github.com/users/jndavidz/followers",
+      "following_url": "https://api.github.com/users/jndavidz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jndavidz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jndavidz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jndavidz/subscriptions",
+      "organizations_url": "https://api.github.com/users/jndavidz/orgs",
+      "repos_url": "https://api.github.com/users/jndavidz/repos",
+      "events_url": "https://api.github.com/users/jndavidz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jndavidz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "referenced",
+    "commit_id": "d30ebb04599626ecba5e52d930efe14ccf1b0b07",
+    "commit_url": "https://api.github.com/repos/jndavidz/musicdl/commits/d30ebb04599626ecba5e52d930efe14ccf1b0b07",
+    "created_at": "2026-08-10T04:18:12Z",
+    "performed_via_github_app": null
+  }
+]

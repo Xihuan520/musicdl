@@ -1,0 +1,32 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 92460416333,
+      "run_id": 31051796142,
+      "workflow_name": "pip in /. for cryptography - Update #1509645749",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/runs/31051796142",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCEXdhs8AAAAVhxH9TQ",
+      "head_sha": "7d6f8fca6e59c89beb7b467f32aef5d677334b64",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/jobs/92460416333",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/runs/31051796142/job/92460416333",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-08-05T22:11:47Z",
+      "started_at": "2026-08-05T22:11:49Z",
+      "completed_at": "2026-08-05T22:12:31Z",
+      "name": "Dependabot",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/check-runs/92460416333",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000014930,
+      "runner_name": "GitHub Actions 1000014930",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

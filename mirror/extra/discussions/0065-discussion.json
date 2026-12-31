@@ -1,0 +1,53 @@
+{
+  "number": 65,
+  "title": "下载网易默认是flac格式，如何改成320k的mp3？",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/65",
+  "createdAt": "2026-05-09T06:55:53Z",
+  "updatedAt": "2026-05-11T02:56:44Z",
+  "upvoteCount": 1,
+  "isAnswered": true,
+  "category": {
+    "name": "Q&A",
+    "slug": "q-a"
+  },
+  "author": {
+    "login": "showflower",
+    "url": "https://github.com/showflower"
+  },
+  "body": "现在使用的命令行如下\r\nmusicdl -k \"Taylor Swift\" -m NeteaseMusicClient -i \"{'NeteaseMusicClient': {'search_size_per_source': 50, 'max_retries':20}}\"",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 1
+  },
+  "comments_detail": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4BAUWX",
+        "body": "除了apple music，其他平台暂时都不支持自己选择音质，都是默认下载最高音质的，你可以先下载然后自己ffmpeg批量降音质。\r\n\r\n当然，对于网易云，一个临时的解决方案是你可以修改https://github.com/CharlesPikachu/musicdl/blob/master/musicdl/modules/utils/neteaseutils.py，把MUSIC_QUALITIES的顺序改一下，例如exhigh放到列表第一个，然后从源码重新安装musicdl。\r\n\r\n或者你可以选择一些聚合平台，例如JBSouMusicClient，`musicdl -k \"Taylor Swift\" -m  JBSouMusicClient`，这个平台网易云音乐默认最高音质就是320k。\r\n\r\n当然如果你不需要批量下载，也可用：https://charlespikachu.github.io/musicsquare/  网站默认下载320k的，对于网易云",
+        "createdAt": "2026-05-09T08:24:25Z",
+        "isAnswer": true,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 1,
+          "nodes": [
+            {
+              "id": "DC_kwDOCEXdhs4BAXqs",
+              "body": "谢谢耐心回复，我是windows系统，直接改的AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\musicdl\\modules\\utils\\neteaseutils.py 文件，默认就是下载320kbps的了。\r\n再次感谢。",
+              "createdAt": "2026-05-11T02:56:43Z",
+              "author": {
+                "login": "showflower"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "number": 129,
+  "title": "请问有提供MV接口吗？",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/129",
+  "createdAt": "2026-12-25T10:37:40Z",
+  "updatedAt": "2026-12-25T10:37:40Z",
+  "upvoteCount": 1,
+  "isAnswered": null,
+  "category": {
+    "name": "General",
+    "slug": "general"
+  },
+  "author": {
+    "login": "diedcow1",
+    "url": "https://github.com/diedcow1"
+  },
+  "body": "RT.",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0
+  },
+  "comments_detail": {
+    "totalCount": 0,
+    "nodes": []
+  }
+}

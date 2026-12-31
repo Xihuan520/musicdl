@@ -1,0 +1,170 @@
+[
+  {
+    "sha": "15e4cdc5116b036b0b14b6b43af42e458c636049",
+    "node_id": "C_kwDOCEXdhtoAKDE1ZTRjZGM1MTE2YjAzNmIwYjE0YjZiNDNhZjQyZTQ1OGM2MzYwNDk",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/15e4cdc5116b036b0b14b6b43af42e458c636049",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/15e4cdc5116b036b0b14b6b43af42e458c636049",
+    "author": {
+      "name": "TuKuai",
+      "email": "w1961459892@gmail.com",
+      "date": "2026-07-26T14:49:45Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-26T14:49:45Z"
+    },
+    "tree": {
+      "sha": "b7b98db8dfe05402a3ae33575379d2294657577c",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/b7b98db8dfe05402a3ae33575379d2294657577c"
+    },
+    "message": "Update build_cookies_for_joox.py\n\nsafe try",
+    "parents": [
+      {
+        "sha": "802ad5dcef9b06059030681e89400c9805c06bff",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/802ad5dcef9b06059030681e89400c9805c06bff",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/802ad5dcef9b06059030681e89400c9805c06bff"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqZh6JCRC1aQ7uu5UhlAAAGTcQAAlZX/R4/mjh1BTFwFnN41LM\nhaMFXXIM4BYwUxlXfbjo2dn8yzJtKsZ60i/GdBgLO5T0rJays0i10i7m2KFzh1fu\nin9qCI4VfeyQZjNtgbYslxJA0v7S9mcC6TV7PFuqV1zMlEYhUroEtQ1Gx1KOCEpZ\nkYTzxPN2D4vb+Ei/y0fouEQjyGJi0PW+mge13d6KDqWAB8G3sE9J59Z3LM3F6Pf5\nKDRPK9cbh8nWkpz+j2hCofQbP95g3C2Qd35xjHuG5ausO7nZIOaJ/JgzVcAnlCd9\nGDQAKTzUdvEDGbr+ezNuRL0Y6dv2eAWD5IZuWSogIUvoLuwoUlBgM68L8AK1H8DO\nVOn6PQJ1LI8v9OQeW36zuwLjJ7DDwyClydziZna3ecB9J2GbY8lAYpsJag5lG0rz\nl/BMJY7GCI3myUJLw1Vpgdrh8neD8oJPmS7k/MRyM2DZ59DS1ucOGpPJ+XN5E+6X\nlgjB887WGkVZY3BqgdA6BpXkHCoAM9sX8PROp4zYV1l7ewlzbrDAS0YAcSMrg1DK\nwYzoebe2EPYucCWzVAQMTq8c5+M5/4cAUrAaVpSW3UhM4HaA/jWRVMUrWoGwKlY1\nbHLEt13LPCXsLod4gRfDE36qApH34y/v0UC6/Yrhd1ye3Iibim8X/FowOmNRewXB\ndeWaRcCtHRkj3XEnlDdw\n=b6ki\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree b7b98db8dfe05402a3ae33575379d2294657577c\nparent 802ad5dcef9b06059030681e89400c9805c06bff\nauthor TuKuai <w1961459892@gmail.com> 1785077385 +0800\ncommitter GitHub <noreply@github.com> 1785077385 +0800\n\nUpdate build_cookies_for_joox.py\n\nsafe try",
+      "verified_at": "2026-07-26T14:49:46Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 28502654390,
+    "node_id": "CE_lADOCEXdhs8AAAABKOWHX88AAAAGouP9tg",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/28502654390",
+    "actor": {
+      "login": "CharlesPikachu",
+      "id": 36195560,
+      "node_id": "MDQ6VXNlcjM2MTk1NTYw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36195560?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CharlesPikachu",
+      "html_url": "https://github.com/CharlesPikachu",
+      "followers_url": "https://api.github.com/users/CharlesPikachu/followers",
+      "following_url": "https://api.github.com/users/CharlesPikachu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CharlesPikachu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CharlesPikachu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CharlesPikachu/subscriptions",
+      "organizations_url": "https://api.github.com/users/CharlesPikachu/orgs",
+      "repos_url": "https://api.github.com/users/CharlesPikachu/repos",
+      "events_url": "https://api.github.com/users/CharlesPikachu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CharlesPikachu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-26T16:30:31Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 28531467039,
+    "node_id": "UE_lADOCEXdhs8AAAABKOWHX88AAAAGpJujHw",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/28531467039",
+    "actor": {
+      "login": "GallantTarry",
+      "id": 273009220,
+      "node_id": "U_kgDOEEXKRA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/273009220?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/GallantTarry",
+      "html_url": "https://github.com/GallantTarry",
+      "followers_url": "https://api.github.com/users/GallantTarry/followers",
+      "following_url": "https://api.github.com/users/GallantTarry/following{/other_user}",
+      "gists_url": "https://api.github.com/users/GallantTarry/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/GallantTarry/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/GallantTarry/subscriptions",
+      "organizations_url": "https://api.github.com/users/GallantTarry/orgs",
+      "repos_url": "https://api.github.com/users/GallantTarry/repos",
+      "events_url": "https://api.github.com/users/GallantTarry/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/GallantTarry/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "unsubscribed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-27T10:24:22Z",
+    "performed_via_github_app": null
+  },
+  {
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/comments/6723810091",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/pull/92#issuecomment-6723810091",
+    "issue_url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/92",
+    "id": 6723810091,
+    "node_id": "IC_kwDOCEXdhs8AAAABkMUzKw",
+    "user": {
+      "login": "GallantTarry",
+      "id": 273009220,
+      "node_id": "U_kgDOEEXKRA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/273009220?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/GallantTarry",
+      "html_url": "https://github.com/GallantTarry",
+      "followers_url": "https://api.github.com/users/GallantTarry/followers",
+      "following_url": "https://api.github.com/users/GallantTarry/following{/other_user}",
+      "gists_url": "https://api.github.com/users/GallantTarry/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/GallantTarry/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/GallantTarry/subscriptions",
+      "organizations_url": "https://api.github.com/users/GallantTarry/orgs",
+      "repos_url": "https://api.github.com/users/GallantTarry/repos",
+      "events_url": "https://api.github.com/users/GallantTarry/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/GallantTarry/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-11-08T16:09:22Z",
+    "updated_at": "2026-11-08T16:09:22Z",
+    "body": "bro delete this commits  ty，its just a mistake try to learn forks，ty。",
+    "author_association": "NONE",
+    "reactions": {
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/comments/6723810091/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null,
+    "event": "commented",
+    "actor": {
+      "login": "GallantTarry",
+      "id": 273009220,
+      "node_id": "U_kgDOEEXKRA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/273009220?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/GallantTarry",
+      "html_url": "https://github.com/GallantTarry",
+      "followers_url": "https://api.github.com/users/GallantTarry/followers",
+      "following_url": "https://api.github.com/users/GallantTarry/following{/other_user}",
+      "gists_url": "https://api.github.com/users/GallantTarry/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/GallantTarry/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/GallantTarry/subscriptions",
+      "organizations_url": "https://api.github.com/users/GallantTarry/orgs",
+      "repos_url": "https://api.github.com/users/GallantTarry/repos",
+      "events_url": "https://api.github.com/users/GallantTarry/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/GallantTarry/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  }
+]

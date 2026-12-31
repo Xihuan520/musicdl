@@ -1,0 +1,143 @@
+[
+  {
+    "sha": "4914bbf776056272933d6d28835f1abced4eab7f",
+    "node_id": "C_kwDOCEXdhtoAKDQ5MTRiYmY3NzYwNTYyNzI5MzNkNmQyODgzNWYxYWJjZWQ0ZWFiN2Y",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/4914bbf776056272933d6d28835f1abced4eab7f",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/4914bbf776056272933d6d28835f1abced4eab7f",
+    "author": {
+      "name": "futuristau",
+      "email": "futurist.au@gmail.com",
+      "date": "2026-01-08T03:02:34Z"
+    },
+    "committer": {
+      "name": "futuristau",
+      "email": "futurist.au@gmail.com",
+      "date": "2026-01-08T03:02:34Z"
+    },
+    "tree": {
+      "sha": "dcc1c260c1c20eda7a1b6136853709d6202d61ba",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/dcc1c260c1c20eda7a1b6136853709d6202d61ba"
+    },
+    "message": "Added  _write_audio_tags() to add basic tags to file",
+    "parents": [
+      {
+        "sha": "bacc6ef146e0a0e77629d3d0596a0c189e8a4737",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/bacc6ef146e0a0e77629d3d0596a0c189e8a4737",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/bacc6ef146e0a0e77629d3d0596a0c189e8a4737"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "c56fc5d1d0aa31e624808d962af47a9254a28458",
+    "node_id": "C_kwDOCEXdhtoAKGM1NmZjNWQxZDBhYTMxZTYyNDgwOGQ5NjJhZjQ3YTkyNTRhMjg0NTg",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/c56fc5d1d0aa31e624808d962af47a9254a28458",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/c56fc5d1d0aa31e624808d962af47a9254a28458",
+    "author": {
+      "name": "futuristau",
+      "email": "futurist.au@gmail.com",
+      "date": "2026-01-08T03:48:03Z"
+    },
+    "committer": {
+      "name": "futuristau",
+      "email": "futurist.au@gmail.com",
+      "date": "2026-01-08T03:48:03Z"
+    },
+    "tree": {
+      "sha": "a86eb43c9845198cc2ebdde4c7c48c8a4f370a5f",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/a86eb43c9845198cc2ebdde4c7c48c8a4f370a5f"
+    },
+    "message": "Added obj.save() to setmetadata() as no tags were being saved",
+    "parents": [
+      {
+        "sha": "4914bbf776056272933d6d28835f1abced4eab7f",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/4914bbf776056272933d6d28835f1abced4eab7f",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/4914bbf776056272933d6d28835f1abced4eab7f"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "3394bc2fc7cfbf7fafd8bab0c0c849e0b9cc3b1d",
+    "node_id": "C_kwDOCEXdhtoAKDMzOTRiYzJmYzdjZmJmN2ZhZmQ4YmFiMGMwYzg0OWUwYjljYzNiMWQ",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/3394bc2fc7cfbf7fafd8bab0c0c849e0b9cc3b1d",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/3394bc2fc7cfbf7fafd8bab0c0c849e0b9cc3b1d",
+    "author": {
+      "name": "futuristau",
+      "email": "futurist.au@gmail.com",
+      "date": "2026-01-08T03:51:09Z"
+    },
+    "committer": {
+      "name": "futuristau",
+      "email": "futurist.au@gmail.com",
+      "date": "2026-01-08T03:51:09Z"
+    },
+    "tree": {
+      "sha": "1a5286f714cee4c0e8f63de1ce1340475aa06448",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/1a5286f714cee4c0e8f63de1ce1340475aa06448"
+    },
+    "message": "Cleaned up tidal.py imports",
+    "parents": [
+      {
+        "sha": "c56fc5d1d0aa31e624808d962af47a9254a28458",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/c56fc5d1d0aa31e624808d962af47a9254a28458",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/c56fc5d1d0aa31e624808d962af47a9254a28458"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 21958456683,
+    "node_id": "CE_lADOCEXdhs7iBUQ-zwAAAAUc03Vr",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/21958456683",
+    "actor": {
+      "login": "CharlesPikachu",
+      "id": 36195560,
+      "node_id": "MDQ6VXNlcjM2MTk1NTYw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36195560?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CharlesPikachu",
+      "html_url": "https://github.com/CharlesPikachu",
+      "followers_url": "https://api.github.com/users/CharlesPikachu/followers",
+      "following_url": "https://api.github.com/users/CharlesPikachu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CharlesPikachu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CharlesPikachu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CharlesPikachu/subscriptions",
+      "organizations_url": "https://api.github.com/users/CharlesPikachu/orgs",
+      "repos_url": "https://api.github.com/users/CharlesPikachu/repos",
+      "events_url": "https://api.github.com/users/CharlesPikachu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CharlesPikachu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-01-10T00:24:14Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

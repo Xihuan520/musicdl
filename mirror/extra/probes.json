@@ -1,0 +1,33 @@
+{
+  "commit_comments": 0,
+  "security_advisories": [],
+  "deployments": 0,
+  "environments": {
+    "total_count": 0,
+    "environments": []
+  },
+  "wiki": "musicdl.wiki.git 不存在（has_wiki=true 但从未创建页面）",
+  "projects_v2": "token 缺 read:project scope，GraphQL 查询 projectsV2 被拒（INSUFFICIENT_SCOPES），无法枚举",
+  "packages": "REST /packages 404，上游无 Packages",
+  "actions": {
+    "workflows": 4,
+    "runs": 135,
+    "artifacts": 0,
+    "可下载产物": "无（全部运行未上传 artifact，或已过期）"
+  },
+  "discussions": {
+    "count": 11,
+    "comments": 10,
+    "replies": 5,
+    "接口": "GraphQL（REST 无 discussions 端点）"
+  },
+  "forks": {
+    "api_listed": 1169,
+    "repo_forks_count": 1184,
+    "差异说明": "forks_count 含已被删除/转私有/失效的 fork，API 列表仅返回现存公开 fork，翻到最后一页即结束（69 条），非截断"
+  },
+  "timeline": {
+    "threads": 119,
+    "events": 693
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 97305443709,
+      "run_id": 32683944422,
+      "workflow_name": "G4F Issue Auto Reply",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/runs/32683944422",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCEXdhs8AAAAWp9s9fQ",
+      "head_sha": "f9e40ec722a7f7b01dea518ecf60e9bb180f9b16",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/jobs/97305443709",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/runs/32683944422/job/97305443709",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-08-24T02:42:28Z",
+      "started_at": "2026-08-24T02:42:29Z",
+      "completed_at": "2026-08-24T02:45:46Z",
+      "name": "reply",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/check-runs/97305443709",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000015737,
+      "runner_name": "GitHub Actions 1000015737",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

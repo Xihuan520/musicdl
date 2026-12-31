@@ -1,0 +1,189 @@
+[
+  {
+    "number": 129,
+    "title": "请问有提供MV接口吗？",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/129",
+    "createdAt": "2026-12-25T10:37:40Z",
+    "category": {
+      "name": "General",
+      "slug": "general"
+    },
+    "author": {
+      "login": "diedcow1",
+      "url": "https://github.com/diedcow1"
+    },
+    "upvoteCount": 1,
+    "isAnswered": null,
+    "comments": 0
+  },
+  {
+    "number": 114,
+    "title": "can someone help me with how to use amdecrypt.",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/114",
+    "createdAt": "2026-11-04T02:10:09Z",
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    },
+    "author": {
+      "login": "56789Qz",
+      "url": "https://github.com/56789Qz"
+    },
+    "upvoteCount": 1,
+    "isAnswered": false,
+    "comments": 1
+  },
+  {
+    "number": 88,
+    "title": "Oh my god! musicdl is so NEW BEE! Completely solve my music-finding pain!",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/88",
+    "createdAt": "2026-07-16T14:49:21Z",
+    "category": {
+      "name": "General",
+      "slug": "general"
+    },
+    "author": {
+      "login": "vagra",
+      "url": "https://github.com/vagra"
+    },
+    "upvoteCount": 1,
+    "isAnswered": null,
+    "comments": 0
+  },
+  {
+    "number": 81,
+    "title": "关于MUSICDL在SODAmusic方面的优化",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/81",
+    "createdAt": "2026-06-24T02:58:12Z",
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    },
+    "author": {
+      "login": "stoke2006",
+      "url": "https://github.com/stoke2006"
+    },
+    "upvoteCount": 1,
+    "isAnswered": null,
+    "comments": 4
+  },
+  {
+    "number": 67,
+    "title": "TIDALMusicClient downloads m4a instead of flac",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/67",
+    "createdAt": "2026-05-10T17:02:12Z",
+    "category": {
+      "name": "General",
+      "slug": "general"
+    },
+    "author": {
+      "login": "polcsa",
+      "url": "https://github.com/polcsa"
+    },
+    "upvoteCount": 1,
+    "isAnswered": null,
+    "comments": 1
+  },
+  {
+    "number": 77,
+    "title": "Excuse me, but is there any way to remove the numbers at the end of a downloaded file",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/77",
+    "createdAt": "2026-05-25T05:35:17Z",
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    },
+    "author": {
+      "login": "StudiedGuitar67",
+      "url": "https://github.com/StudiedGuitar67"
+    },
+    "upvoteCount": 1,
+    "isAnswered": true,
+    "comments": 1
+  },
+  {
+    "number": 65,
+    "title": "下载网易默认是flac格式，如何改成320k的mp3？",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/65",
+    "createdAt": "2026-05-09T06:55:53Z",
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    },
+    "author": {
+      "login": "showflower",
+      "url": "https://github.com/showflower"
+    },
+    "upvoteCount": 1,
+    "isAnswered": true,
+    "comments": 1
+  },
+  {
+    "number": 54,
+    "title": "can we get a simple GUI version for those of us who have no clue about python?",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/54",
+    "createdAt": "2026-03-19T17:02:30Z",
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    },
+    "author": {
+      "login": "DJAetius",
+      "url": "https://github.com/DJAetius"
+    },
+    "upvoteCount": 1,
+    "isAnswered": null,
+    "comments": 1
+  },
+  {
+    "number": 53,
+    "title": "关于批量下载",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/53",
+    "createdAt": "2026-03-19T09:06:25Z",
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    },
+    "author": {
+      "login": "gfngty",
+      "url": "https://github.com/gfngty"
+    },
+    "upvoteCount": 0,
+    "isAnswered": null,
+    "comments": 0
+  },
+  {
+    "number": 45,
+    "title": "有人成功下载apple music alac的文件吗",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/45",
+    "createdAt": "2026-02-11T06:23:48Z",
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    },
+    "author": {
+      "login": "CreateTheWorld123",
+      "url": "https://github.com/CreateTheWorld123"
+    },
+    "upvoteCount": 1,
+    "isAnswered": false,
+    "comments": 1
+  },
+  {
+    "number": 34,
+    "title": "Welcome to musicdl Discussions!",
+    "url": "https://github.com/CharlesPikachu/musicdl/discussions/34",
+    "createdAt": "2025-11-25T15:04:55Z",
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    },
+    "author": {
+      "login": "CharlesPikachu",
+      "url": "https://github.com/CharlesPikachu"
+    },
+    "upvoteCount": 1,
+    "isAnswered": null,
+    "comments": 0
+  }
+]

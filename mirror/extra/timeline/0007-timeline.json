@@ -1,0 +1,250 @@
+[
+  {
+    "sha": "30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+    "node_id": "MDY6Q29tbWl0MTM4Nzk2NDIyOjMwYzI1OGMwYWI3ZWMyZjI1MmFmZGYxMjE1MmFlNmM3Y2I4YmJiMzQ=",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+    "author": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-04-14T04:14:55Z"
+    },
+    "committer": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-04-14T04:14:55Z"
+    },
+    "tree": {
+      "sha": "7dbeacf8909d97650419f62080dc281ad18af175",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/7dbeacf8909d97650419f62080dc281ad18af175"
+    },
+    "message": "Update musicdl.py\n\n更新musicdl.py运行目录，方便在命令行中在任意目录执行该文件而不会报错（以前会报错json配置文件找不到）\n可以结合linux的alias别名命令，创建一个全局的下载命令\n如alias musicdl='python /f/GitHub/Music-Downloader/musicdl/musicdl.py'",
+    "parents": [
+      {
+        "sha": "14813525ffa0f7a4ec336c56f6a7e2c6a83df310",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/14813525ffa0f7a4ec336c56f6a7e2c6a83df310",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/14813525ffa0f7a4ec336c56f6a7e2c6a83df310"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 3229494188,
+    "node_id": "MDIzOkhlYWRSZWZGb3JjZVB1c2hlZEV2ZW50MzIyOTQ5NDE4OA==",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/3229494188",
+    "actor": {
+      "login": "gaohongkui",
+      "id": 38203359,
+      "node_id": "MDQ6VXNlcjM4MjAzMzU5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38203359?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/gaohongkui",
+      "html_url": "https://github.com/gaohongkui",
+      "followers_url": "https://api.github.com/users/gaohongkui/followers",
+      "following_url": "https://api.github.com/users/gaohongkui/following{/other_user}",
+      "gists_url": "https://api.github.com/users/gaohongkui/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/gaohongkui/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/gaohongkui/subscriptions",
+      "organizations_url": "https://api.github.com/users/gaohongkui/orgs",
+      "repos_url": "https://api.github.com/users/gaohongkui/repos",
+      "events_url": "https://api.github.com/users/gaohongkui/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/gaohongkui/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "head_ref_force_pushed",
+    "commit_id": "30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+    "commit_url": "https://api.github.com/repos/gaohongkui/Music-Downloader/commits/30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+    "created_at": "2020-04-14T05:10:49Z",
+    "performed_via_github_app": null
+  },
+  {
+    "sha": "7cac2ca7eb4b7b4d49eab0c7f0e355fa7a45da91",
+    "node_id": "MDY6Q29tbWl0MTM4Nzk2NDIyOjdjYWMyY2E3ZWI0YjdiNGQ0OWVhYjBjN2YwZTM1NWZhN2E0NWRhOTE=",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/7cac2ca7eb4b7b4d49eab0c7f0e355fa7a45da91",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/7cac2ca7eb4b7b4d49eab0c7f0e355fa7a45da91",
+    "author": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-04-14T05:14:29Z"
+    },
+    "committer": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-04-14T05:14:29Z"
+    },
+    "tree": {
+      "sha": "1948386d7da9fbe3d6b859fb2e841b1b7cca31b6",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/1948386d7da9fbe3d6b859fb2e841b1b7cca31b6"
+    },
+    "message": "Update musicdl.py\n\n修复了上一次提交中，在musicdl.py所在目录直接执行会报错的问题。\n实现了真正的任意路径运行",
+    "parents": [
+      {
+        "sha": "30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/30c258c0ab7ec2f252afdf12152ae6c7cb8bbb34"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 3229684651,
+    "node_id": "MDE3OlJlbmFtZWRUaXRsZUV2ZW50MzIyOTY4NDY1MQ==",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/3229684651",
+    "actor": {
+      "login": "gaohongkui",
+      "id": 38203359,
+      "node_id": "MDQ6VXNlcjM4MjAzMzU5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38203359?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/gaohongkui",
+      "html_url": "https://github.com/gaohongkui",
+      "followers_url": "https://api.github.com/users/gaohongkui/followers",
+      "following_url": "https://api.github.com/users/gaohongkui/following{/other_user}",
+      "gists_url": "https://api.github.com/users/gaohongkui/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/gaohongkui/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/gaohongkui/subscriptions",
+      "organizations_url": "https://api.github.com/users/gaohongkui/orgs",
+      "repos_url": "https://api.github.com/users/gaohongkui/repos",
+      "events_url": "https://api.github.com/users/gaohongkui/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/gaohongkui/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "renamed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2020-04-14T06:38:53Z",
+    "rename": {
+      "from": "Update musicdl.py",
+      "to": "允许全局运行"
+    },
+    "performed_via_github_app": null
+  },
+  {
+    "sha": "7b50a305ad536c2fc4d8124b3317148b980a24bb",
+    "node_id": "MDY6Q29tbWl0MTM4Nzk2NDIyOjdiNTBhMzA1YWQ1MzZjMmZjNGQ4MTI0YjMzMTcxNDhiOTgwYTI0YmI=",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/7b50a305ad536c2fc4d8124b3317148b980a24bb",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/7b50a305ad536c2fc4d8124b3317148b980a24bb",
+    "author": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-05-21T14:21:45Z"
+    },
+    "committer": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-05-21T14:21:45Z"
+    },
+    "tree": {
+      "sha": "8084eb4ff70383775a407f0cac9e0d76c7ebb110",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/8084eb4ff70383775a407f0cac9e0d76c7ebb110"
+    },
+    "message": "Merge branch 'master' of https://github.com/CharlesPikachu/Music-Downloader",
+    "parents": [
+      {
+        "sha": "7cac2ca7eb4b7b4d49eab0c7f0e355fa7a45da91",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/7cac2ca7eb4b7b4d49eab0c7f0e355fa7a45da91",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/7cac2ca7eb4b7b4d49eab0c7f0e355fa7a45da91"
+      },
+      {
+        "sha": "cd5d27a211a7d0f1153d2242083d9776d7033a3b",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/cd5d27a211a7d0f1153d2242083d9776d7033a3b",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/cd5d27a211a7d0f1153d2242083d9776d7033a3b"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "62ca221867ed53a9719344ab7bba77fef31ebfe4",
+    "node_id": "MDY6Q29tbWl0MTM4Nzk2NDIyOjYyY2EyMjE4NjdlZDUzYTk3MTkzNDRhYjdiYmE3N2ZlZjMxZWJmZTQ=",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/62ca221867ed53a9719344ab7bba77fef31ebfe4",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/62ca221867ed53a9719344ab7bba77fef31ebfe4",
+    "author": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-05-21T15:16:53Z"
+    },
+    "committer": {
+      "name": "gaohongkui",
+      "email": "1427224680@qq.com",
+      "date": "2020-05-21T15:16:53Z"
+    },
+    "tree": {
+      "sha": "d2b5fb28e83fe85a69b551ffa7b20849d797e5d3",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/d2b5fb28e83fe85a69b551ffa7b20849d797e5d3"
+    },
+    "message": "排除下载文件",
+    "parents": [
+      {
+        "sha": "7b50a305ad536c2fc4d8124b3317148b980a24bb",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/7b50a305ad536c2fc4d8124b3317148b980a24bb",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/7b50a305ad536c2fc4d8124b3317148b980a24bb"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 5762217149,
+    "node_id": "CE_lADOCEXdhs4juGaLzwAAAAFXdHS9",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/5762217149",
+    "actor": {
+      "login": "CharlesPikachu",
+      "id": 36195560,
+      "node_id": "MDQ6VXNlcjM2MTk1NTYw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36195560?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CharlesPikachu",
+      "html_url": "https://github.com/CharlesPikachu",
+      "followers_url": "https://api.github.com/users/CharlesPikachu/followers",
+      "following_url": "https://api.github.com/users/CharlesPikachu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/CharlesPikachu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/CharlesPikachu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/CharlesPikachu/subscriptions",
+      "organizations_url": "https://api.github.com/users/CharlesPikachu/orgs",
+      "repos_url": "https://api.github.com/users/CharlesPikachu/repos",
+      "events_url": "https://api.github.com/users/CharlesPikachu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/CharlesPikachu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2021-12-14T08:13:49Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

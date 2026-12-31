@@ -1,0 +1,312 @@
+[
+  {
+    "sha": "068daab5fb95c9af5328011497384bc6eaf40c4a",
+    "node_id": "C_kwDOCEXdhtoAKDA2OGRhYWI1ZmI5NWM5YWY1MzI4MDExNDk3Mzg0YmM2ZWFmNDBjNGE",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/068daab5fb95c9af5328011497384bc6eaf40c4a",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/068daab5fb95c9af5328011497384bc6eaf40c4a",
+    "author": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T10:35:55Z"
+    },
+    "committer": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T10:35:55Z"
+    },
+    "tree": {
+      "sha": "2e17e334a838c49b0cea252879bfd58ff329de8d",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/2e17e334a838c49b0cea252879bfd58ff329de8d"
+    },
+    "message": "feat: add cloud API, Windows GUI client and Android WebView client",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "c7d9d3366429fcdc6b500ab39a3770a67ec0f696",
+    "node_id": "C_kwDOCEXdhtoAKGM3ZDlkMzM2NjQyOWZjZGM2YjUwMGFiMzlhMzc3MGE2N2VjMGY2OTY",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/c7d9d3366429fcdc6b500ab39a3770a67ec0f696",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/c7d9d3366429fcdc6b500ab39a3770a67ec0f696",
+    "author": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T11:13:40Z"
+    },
+    "committer": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T11:13:40Z"
+    },
+    "tree": {
+      "sha": "5ab347e9847e5b5cfab25ace2df4986dc44a3dd4",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/5ab347e9847e5b5cfab25ace2df4986dc44a3dd4"
+    },
+    "message": "fix: use China mirrors for apt and pip in Dockerfile",
+    "parents": [
+      {
+        "sha": "068daab5fb95c9af5328011497384bc6eaf40c4a",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/068daab5fb95c9af5328011497384bc6eaf40c4a",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/068daab5fb95c9af5328011497384bc6eaf40c4a"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "a710dbac2a6d98e463043ccb0e27c350fa22b43d",
+    "node_id": "C_kwDOCEXdhtoAKGE3MTBkYmFjMmE2ZDk4ZTQ2MzA0M2NjYjBlMjdjMzUwZmEyMmI0M2Q",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/a710dbac2a6d98e463043ccb0e27c350fa22b43d",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/a710dbac2a6d98e463043ccb0e27c350fa22b43d",
+    "author": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T11:57:24Z"
+    },
+    "committer": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T11:57:24Z"
+    },
+    "tree": {
+      "sha": "f5909f106f9ef4ad53165978af3ec10197cf4afe",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/f5909f106f9ef4ad53165978af3ec10197cf4afe"
+    },
+    "message": "fix: song field aliases, API key header and slow search tuning",
+    "parents": [
+      {
+        "sha": "c7d9d3366429fcdc6b500ab39a3770a67ec0f696",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/c7d9d3366429fcdc6b500ab39a3770a67ec0f696",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/c7d9d3366429fcdc6b500ab39a3770a67ec0f696"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "c5177317b17ec3d15ce0abf6785e78024ab7046e",
+    "node_id": "C_kwDOCEXdhtoAKGM1MTc3MzE3YjE3ZWMzZDE1Y2UwYWJmNjc4NWU3ODAyNGFiNzA0NmU",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/c5177317b17ec3d15ce0abf6785e78024ab7046e",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/c5177317b17ec3d15ce0abf6785e78024ab7046e",
+    "author": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T11:59:54Z"
+    },
+    "committer": {
+      "name": "zzw-198908",
+      "email": "103891517+zzw-198908@users.noreply.github.com",
+      "date": "2026-12-08T11:59:54Z"
+    },
+    "tree": {
+      "sha": "ae23f2919f046342a19251984cef04ff576089b6",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/ae23f2919f046342a19251984cef04ff576089b6"
+    },
+    "message": "chore: put faster music sources first in defaults",
+    "parents": [
+      {
+        "sha": "a710dbac2a6d98e463043ccb0e27c350fa22b43d",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/a710dbac2a6d98e463043ccb0e27c350fa22b43d",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/a710dbac2a6d98e463043ccb0e27c350fa22b43d"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 38616735345,
+    "node_id": "CE_lADOCEXdhs8AAAABmYOlXc8AAAAI_byecQ",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/38616735345",
+    "actor": {
+      "login": "zzw-198908",
+      "id": 103891517,
+      "node_id": "U_kgDOBjFCPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103891517?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzw-198908",
+      "html_url": "https://github.com/zzw-198908",
+      "followers_url": "https://api.github.com/users/zzw-198908/followers",
+      "following_url": "https://api.github.com/users/zzw-198908/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzw-198908/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzw-198908/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzw-198908/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzw-198908/orgs",
+      "repos_url": "https://api.github.com/users/zzw-198908/repos",
+      "events_url": "https://api.github.com/users/zzw-198908/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzw-198908/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-12-08T12:15:40Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 38616764771,
+    "node_id": "REE_lADOCEXdhs8AAAABmYOlXc8AAAAI_b0RYw",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/38616764771",
+    "actor": {
+      "login": "zzw-198908",
+      "id": 103891517,
+      "node_id": "U_kgDOBjFCPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103891517?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzw-198908",
+      "html_url": "https://github.com/zzw-198908",
+      "followers_url": "https://api.github.com/users/zzw-198908/followers",
+      "following_url": "https://api.github.com/users/zzw-198908/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzw-198908/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzw-198908/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzw-198908/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzw-198908/orgs",
+      "repos_url": "https://api.github.com/users/zzw-198908/repos",
+      "events_url": "https://api.github.com/users/zzw-198908/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzw-198908/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "reopened",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-12-08T12:15:57Z",
+    "state_reason": null,
+    "performed_via_github_app": null
+  },
+  {
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/comments/7516608490",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/pull/122#issuecomment-7516608490",
+    "issue_url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/122",
+    "id": 7516608490,
+    "node_id": "IC_kwDOCEXdhs8AAAABwAZX6g",
+    "user": {
+      "login": "zzw-198908",
+      "id": 103891517,
+      "node_id": "U_kgDOBjFCPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103891517?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzw-198908",
+      "html_url": "https://github.com/zzw-198908",
+      "followers_url": "https://api.github.com/users/zzw-198908/followers",
+      "following_url": "https://api.github.com/users/zzw-198908/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzw-198908/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzw-198908/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzw-198908/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzw-198908/orgs",
+      "repos_url": "https://api.github.com/users/zzw-198908/repos",
+      "events_url": "https://api.github.com/users/zzw-198908/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzw-198908/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-12-08T12:15:58Z",
+    "updated_at": "2026-12-08T12:15:58Z",
+    "body": "cancel",
+    "author_association": "NONE",
+    "reactions": {
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/comments/7516608490/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null,
+    "event": "commented",
+    "actor": {
+      "login": "zzw-198908",
+      "id": 103891517,
+      "node_id": "U_kgDOBjFCPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103891517?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzw-198908",
+      "html_url": "https://github.com/zzw-198908",
+      "followers_url": "https://api.github.com/users/zzw-198908/followers",
+      "following_url": "https://api.github.com/users/zzw-198908/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzw-198908/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzw-198908/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzw-198908/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzw-198908/orgs",
+      "repos_url": "https://api.github.com/users/zzw-198908/repos",
+      "events_url": "https://api.github.com/users/zzw-198908/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzw-198908/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "id": 38616789601,
+    "node_id": "CE_lADOCEXdhs8AAAABmYOlXc8AAAAI_b1yYQ",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/38616789601",
+    "actor": {
+      "login": "zzw-198908",
+      "id": 103891517,
+      "node_id": "U_kgDOBjFCPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103891517?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzw-198908",
+      "html_url": "https://github.com/zzw-198908",
+      "followers_url": "https://api.github.com/users/zzw-198908/followers",
+      "following_url": "https://api.github.com/users/zzw-198908/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzw-198908/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzw-198908/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzw-198908/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzw-198908/orgs",
+      "repos_url": "https://api.github.com/users/zzw-198908/repos",
+      "events_url": "https://api.github.com/users/zzw-198908/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzw-198908/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-12-08T12:16:12Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

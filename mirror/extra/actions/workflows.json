@@ -1,0 +1,53 @@
+{
+  "total_count": 4,
+  "workflows": [
+    {
+      "id": 276187006,
+      "node_id": "W_kwDOCEXdhs4Qdkd-",
+      "name": "G4F Issue Auto Reply",
+      "path": ".github/workflows/g4f-issue-reply.yml",
+      "state": "active",
+      "created_at": "2026-05-14T01:08:27.000+08:00",
+      "updated_at": "2026-05-14T01:08:27.000+08:00",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/workflows/276187006",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/blob/master/.github/workflows/g4f-issue-reply.yml",
+      "badge_url": "https://github.com/CharlesPikachu/musicdl/workflows/G4F%20Issue%20Auto%20Reply/badge.svg"
+    },
+    {
+      "id": 323086439,
+      "node_id": "W_kwDOCEXdhs4TQehn",
+      "name": "Permanently delete abusive Issues",
+      "path": ".github/workflows/moderate-issues.yml",
+      "state": "active",
+      "created_at": "2026-07-29T23:47:29.000+08:00",
+      "updated_at": "2026-07-30T00:20:47.000+08:00",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/workflows/323086439",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/blob/master/.github/workflows/moderate-issues.yml",
+      "badge_url": "https://github.com/CharlesPikachu/musicdl/workflows/Permanently%20delete%20abusive%20Issues/badge.svg"
+    },
+    {
+      "id": 242223581,
+      "node_id": "W_kwDOCEXdhs4OcAnd",
+      "name": "Dependabot Updates",
+      "path": "dynamic/dependabot/dependabot-updates",
+      "state": "active",
+      "created_at": "2026-03-06T07:19:48.000+08:00",
+      "updated_at": "2026-03-06T07:19:48.000+08:00",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/workflows/242223581",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/workflows/dependabot/dependabot-updates",
+      "badge_url": "https://github.com/CharlesPikachu/musicdl/actions/workflows/dependabot/dependabot-updates/badge.svg"
+    },
+    {
+      "id": 275560368,
+      "node_id": "W_kwDOCEXdhs4QbLew",
+      "name": "Dependency Graph",
+      "path": "dynamic/dependabot/update-graph",
+      "state": "active",
+      "created_at": "2026-05-13T02:55:11.000+08:00",
+      "updated_at": "2026-05-13T02:55:11.000+08:00",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/workflows/275560368",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/workflows/dependabot/update-graph",
+      "badge_url": "https://github.com/CharlesPikachu/musicdl/actions/workflows/dependabot/update-graph/badge.svg"
+    }
+  ]
+}

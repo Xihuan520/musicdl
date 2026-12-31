@@ -1,0 +1,28 @@
+{
+  "number": 53,
+  "title": "关于批量下载",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/53",
+  "createdAt": "2026-03-19T09:06:25Z",
+  "updatedAt": "2026-03-19T09:06:25Z",
+  "upvoteCount": 0,
+  "isAnswered": null,
+  "category": {
+    "name": "Ideas",
+    "slug": "ideas"
+  },
+  "author": {
+    "login": "gfngty",
+    "url": "https://github.com/gfngty"
+  },
+  "body": "musicdl 能否提供 交互参数，可以不用图形客户端，而是用 命令行 选择 最长时间/中等尺寸/最高尺寸 下载 ",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0
+  },
+  "comments_detail": {
+    "totalCount": 0,
+    "nodes": []
+  }
+}

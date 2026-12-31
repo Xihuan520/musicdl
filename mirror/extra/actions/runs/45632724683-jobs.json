@@ -1,0 +1,105 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 139269941895,
+      "run_id": 45632724683,
+      "workflow_name": "G4F Issue Auto Reply",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/runs/45632724683",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCEXdhs8AAAAgbSKqhw",
+      "head_sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/jobs/139269941895",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/runs/45632724683/job/139269941895",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-25T14:19:05Z",
+      "started_at": "2026-11-25T14:19:07Z",
+      "completed_at": "2026-11-25T14:20:00Z",
+      "name": "reply",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-25T14:19:08Z",
+          "completed_at": "2026-11-25T14:19:09Z"
+        },
+        {
+          "name": "Checkout Repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-25T14:19:09Z",
+          "completed_at": "2026-11-25T14:19:11Z"
+        },
+        {
+          "name": "Set up Python",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-25T14:19:11Z",
+          "completed_at": "2026-11-25T14:19:11Z"
+        },
+        {
+          "name": "Install Dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-25T14:19:11Z",
+          "completed_at": "2026-11-25T14:19:40Z"
+        },
+        {
+          "name": "Create g4f Dirs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-25T14:19:40Z",
+          "completed_at": "2026-11-25T14:19:40Z"
+        },
+        {
+          "name": "Generate and Post Issue Reply",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-25T14:19:40Z",
+          "completed_at": "2026-11-25T14:19:56Z"
+        },
+        {
+          "name": "Post Set up Python",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-11-25T14:19:56Z",
+          "completed_at": "2026-11-25T14:19:56Z"
+        },
+        {
+          "name": "Post Checkout Repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-11-25T14:19:56Z",
+          "completed_at": "2026-11-25T14:19:56Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-25T14:19:56Z",
+          "completed_at": "2026-11-25T14:19:56Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/check-runs/139269941895",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018058,
+      "runner_name": "GitHub Actions 1000018058",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

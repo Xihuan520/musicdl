@@ -1,0 +1,61 @@
+{
+  "number": 54,
+  "title": "can we get a simple GUI version for those of us who have no clue about python?",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/54",
+  "createdAt": "2026-03-19T17:02:30Z",
+  "updatedAt": "2026-04-16T15:03:39Z",
+  "upvoteCount": 1,
+  "isAnswered": null,
+  "category": {
+    "name": "Ideas",
+    "slug": "ideas"
+  },
+  "author": {
+    "login": "DJAetius",
+    "url": "https://github.com/DJAetius"
+  },
+  "body": "Not everyone is versed in python/cmd usage, and I always roll my eyes when projects don't offer a GUI version. it's all chinese to me (no pun intended).\r\n\r\nso can we get a simple GUI version? preferably one that supports Dolby Atmos download.",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 1
+  },
+  "comments_detail": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4A940I",
+        "body": "This repository is primarily used for searching and downloading music, and its recent maintenance is mainly for academic research purposes. In fact, the repo already provides relatively user-friendly command-line and web interfaces for individual music enthusiasts to search for and download their favorite songs. However, if you are not a programming enthusiast, a multimodal model researcher, or a music-related model researcher, you might want to look for other music search and download tools with polished GUIs. I believe there is no shortage of such tools out there.\r\n\r\nAlternatively, you can always look to the community (or take it upon yourself using AI and the musicdl interfaces) to build and open-source beautifully designed, easy-to-use music downloaders.",
+        "createdAt": "2026-03-20T09:46:01Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 2,
+          "nodes": [
+            {
+              "id": "DC_kwDOCEXdhs4A_KlG",
+              "body": "> This repository is primarily used for searching and downloading music, and its recent maintenance is mainly for academic research purposes. In fact, the repo already provides relatively user-friendly command-line and web interfaces for individual music enthusiasts to search for and download their favorite songs. However, if you are not a programming enthusiast, a multimodal model researcher, or a music-related model researcher, you might want to look for other music search and download tools with polished GUIs. I believe there is no shortage of such tools out there.\r\n> \r\n> Alternatively, you can always look to the community (or take it upon yourself using AI and the musicdl interfaces) to build and open-source beautifully designed, easy-to-use music downloaders.\r\n\r\nno shortage of tools indeed, but shortage of tools that actually work",
+              "createdAt": "2026-04-14T15:00:17Z",
+              "author": {
+                "login": "DJAetius"
+              }
+            },
+            {
+              "id": "DC_kwDOCEXdhs4A_SC0",
+              "body": "Maybe you could commission someone to do it.",
+              "createdAt": "2026-04-16T15:03:39Z",
+              "author": {
+                "login": "CharlesPikachu"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

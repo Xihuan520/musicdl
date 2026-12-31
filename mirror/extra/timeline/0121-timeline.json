@@ -1,0 +1,38 @@
+[
+  {
+    "sha": "429bde6beafd55503a2dd451e02d7dd9d87ffac9",
+    "node_id": "C_kwDOCEXdhtoAKDQyOWJkZTZiZWFmZDU1NTAzYTJkZDQ1MWUwMmQ3ZGQ5ZDg3ZmZhYzk",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/429bde6beafd55503a2dd451e02d7dd9d87ffac9",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/429bde6beafd55503a2dd451e02d7dd9d87ffac9",
+    "author": {
+      "name": "CJstate",
+      "email": "142857225+CJstate@users.noreply.github.com",
+      "date": "2026-12-08T03:44:24Z"
+    },
+    "committer": {
+      "name": "CJstate",
+      "email": "142857225+CJstate@users.noreply.github.com",
+      "date": "2026-12-08T03:44:24Z"
+    },
+    "tree": {
+      "sha": "9fa7ea59eb913116eb8fa6639fc177bfdefc998e",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/9fa7ea59eb913116eb8fa6639fc177bfdefc998e"
+    },
+    "message": "utils: create nested parent dirs for N_m3u8DL-RE output\n\nNM3U8DLREDownloadCommand.build() created its output parent with\nmkdir(exist_ok=True), which raises FileNotFoundError when the configured\nsave path has more than one missing directory level; a nested custom\ntmp_dir failed the same way. Pass parents=True so both directories are\ncreated as intended.\n\nSigned-off-by: CJstate <142857225+CJstate@users.noreply.github.com>",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

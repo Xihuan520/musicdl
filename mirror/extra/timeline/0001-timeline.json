@@ -1,0 +1,76 @@
+[
+  {
+    "sha": "6f497313bc0ba049d541c956004a7ace6bb8d63c",
+    "node_id": "MDY6Q29tbWl0MTM4Nzk2NDIyOjZmNDk3MzEzYmMwYmEwNDlkNTQxYzk1NjAwNGE3YWNlNmJiOGQ2M2M=",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/6f497313bc0ba049d541c956004a7ace6bb8d63c",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/6f497313bc0ba049d541c956004a7ace6bb8d63c",
+    "author": {
+      "name": "Fabriccio Antonio Guzman Denham Deliot",
+      "email": "fabriccio-guzman13@hotmail.com",
+      "date": "2018-07-13T19:46:00Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2018-07-13T19:46:00Z"
+    },
+    "tree": {
+      "sha": "69652b9090513356d78e6de8dab005ecf8eda21f",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/69652b9090513356d78e6de8dab005ecf8eda21f"
+    },
+    "message": "Merge pull request #1 from CharlesPikachu/master\n\nupdate",
+    "parents": [
+      {
+        "sha": "54db6c2e12d09ae2ff7ede422f12f09be699d388",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/54db6c2e12d09ae2ff7ede422f12f09be699d388",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/54db6c2e12d09ae2ff7ede422f12f09be699d388"
+      },
+      {
+        "sha": "b23fc41405c1e10ddc62af40b06a7581b1b26458",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/b23fc41405c1e10ddc62af40b06a7581b1b26458",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/b23fc41405c1e10ddc62af40b06a7581b1b26458"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJbSQF4CRBK7hj4Ov3rIwAAdHIIAHOOfwgyDI8QSIZRcCnlUM4m\nC6dRqjDwdEtRbw1mrmyLUh/H8boB8eDyNhsDsSMqc2FC/b4qnBmL8fGwjEUHwBBi\nhjyObOWHSPuLaRBdhypMYKKehDx5lEgi9tGklFdBEQZL0tDKao2PQ1ObwhWH7v/f\nJTL8a+uWPe8D1yB951BSiTBdovkKRVaFOOlMCCPTZhPoiOIJ9mdFOE4dUc+viL6G\n72Xn8aOv/Dgs6F758SQzC5x73qOHnqZcBTSb9f6NZFanoudDSAlI2JjuY0RSCQZY\nXQAmfOg/PHEonWdsnDnWXNYunck1JbDF9QH2udAag6IbANeuGuOA5p704EtgsgI=\n=Ij9Z\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 69652b9090513356d78e6de8dab005ecf8eda21f\nparent 54db6c2e12d09ae2ff7ede422f12f09be699d388\nparent b23fc41405c1e10ddc62af40b06a7581b1b26458\nauthor Fabriccio Antonio Guzman Denham Deliot <fabriccio-guzman13@hotmail.com> 1531511160 -0500\ncommitter GitHub <noreply@github.com> 1531511160 -0500\n\nMerge pull request #1 from CharlesPikachu/master\n\nupdate",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 1959254691,
+    "node_id": "MDExOkNsb3NlZEV2ZW50MTk1OTI1NDY5MQ==",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/events/1959254691",
+    "actor": {
+      "login": "fabriguzden",
+      "id": 27593140,
+      "node_id": "MDQ6VXNlcjI3NTkzMTQw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/27593140?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/fabriguzden",
+      "html_url": "https://github.com/fabriguzden",
+      "followers_url": "https://api.github.com/users/fabriguzden/followers",
+      "following_url": "https://api.github.com/users/fabriguzden/following{/other_user}",
+      "gists_url": "https://api.github.com/users/fabriguzden/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/fabriguzden/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/fabriguzden/subscriptions",
+      "organizations_url": "https://api.github.com/users/fabriguzden/orgs",
+      "repos_url": "https://api.github.com/users/fabriguzden/repos",
+      "events_url": "https://api.github.com/users/fabriguzden/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/fabriguzden/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2018-11-12T03:06:05Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

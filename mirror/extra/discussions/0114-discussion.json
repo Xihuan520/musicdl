@@ -1,0 +1,44 @@
+{
+  "number": 114,
+  "title": "can someone help me with how to use amdecrypt.",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/114",
+  "createdAt": "2026-11-04T02:10:09Z",
+  "updatedAt": "2026-12-11T14:27:33Z",
+  "upvoteCount": 1,
+  "isAnswered": false,
+  "category": {
+    "name": "Q&A",
+    "slug": "q-a"
+  },
+  "author": {
+    "login": "56789Qz",
+    "url": "https://github.com/56789Qz"
+  },
+  "body": "i know owner dont want to get in trouble so its like a mystery written, well Ai help me set up all of them but i dont know what to do with wrapper sever and how to a active them  ",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 1
+  },
+  "comments_detail": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4BNg2b",
+        "body": "You don't invoke `amdecrypt` manually—`musicdl` calls it automatically once `use_wrapper: True` is enabled on `AppleMusicClient`.\n\nHere is how the pieces fit together in the codebase ([`docs/Clients.md`](https://github.com/CharlesPikachu/musicdl/blob/master/docs/Clients.md), [`docs/Install.md`](https://github.com/CharlesPikachu/musicdl/blob/master/docs/Install.md)):\n\n### 1. Required CLI tools on `PATH`\nMake sure all four external tools are installed and discoverable on `PATH`:\n- `ffmpeg`\n- `N_m3u8DL-RE`\n- `mp4decrypt` (from Bento4 — [`AmdecryptCommand.build`](https://github.com/CharlesPikachu/musicdl/blob/master/musicdl/modules/utils/cmd.py#L337-L341) automatically locates `mp4decrypt` and passes its path to `amdecrypt`)\n- `amdecrypt` (from the [`clitools` release](https://github.com/CharlesPikachu/musicdl/releases/tag/clitools))\n\nQuick check:\n```bash\npython -c \"import shutil; print({t: shutil.which(t) for t in ['ffmpeg', 'N_m3u8DL-RE', 'mp4decrypt', 'amdecrypt']})\"\n```\nAll four must print a valid path (not `None`).\n\n### 2. Start the wrapper server\n1. Set up and start the server from [`WorldObservationLog/wrapper`](https://github.com/WorldObservationLog/wrapper) (follow that repo's README to log in with your Apple account and start it).\n2. **Windows note** (from [`docs/Clients.md`](https://github.com/CharlesPikachu/musicdl/blob/master/docs/Clients.md)): decryption will very likely fail if you run the wrapper natively on Windows—run the wrapper server inside **Ubuntu on WSL** instead.\n3. By default, the wrapper exposes an account endpoint (port `30020`) and a decrypt endpoint (port `10020`).\n\n### 3. Activate it in `musicdl`\nPass `use_wrapper: True` along with `wrapper_account_url` and `wrapper_decrypt_ip` matching your running wrapper server:\n\n**CLI:**\n```bash\nmusicdl -m AppleMusicClient -i \"{'AppleMusicClient': {'search_size_per_source': 3, 'language': 'en-US', 'use_wrapper': True, 'wrapper_account_url': 'http://127.0.0.1:30020/', 'wrapper_decrypt_ip': '127.0.0.1:10020'}}\"\n```\n\n**Python:**\n```python\nfrom musicdl import musicdl\n\ninit_music_clients_cfg = {\n    'AppleMusicClient': {\n        'search_size_per_source': 3,\n        'language': 'en-US',\n        'use_wrapper': True,\n        'wrapper_account_url': 'http://127.0.0.1:30020/',\n        'wrapper_decrypt_ip': '127.0.0.1:10020',\n    }\n}\nmusic_client = musicdl.MusicClient(music_sources=['AppleMusicClient'], init_music_clients_cfg=init_music_clients_cfg)\n```\nWhen `use_wrapper` is `True` (and a non-legacy codec such as `alac` is used), [`AppleMusicClientDownloadSongUtils.stage`](https://github.com/CharlesPikachu/musicdl/blob/master/musicdl/modules/utils/appleutils.py#L695-L709) automatically runs `amdecrypt` against `wrapper_decrypt_ip`.",
+        "createdAt": "2026-12-11T14:27:32Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "shubhransh-gupta",
+          "url": "https://github.com/shubhransh-gupta"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      }
+    ]
+  }
+}

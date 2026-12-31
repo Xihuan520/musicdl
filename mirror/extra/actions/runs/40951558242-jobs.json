@@ -1,0 +1,73 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 123720721847,
+      "run_id": 40951558242,
+      "workflow_name": "pip in /. for Pillow - Update #1664009462",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/runs/40951558242",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCEXdhs8AAAAczlRltw",
+      "head_sha": "dca2f0967e46a8faf8d279737535471102d74ca3",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/jobs/123720721847",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/runs/40951558242/job/123720721847",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-29T20:43:26Z",
+      "started_at": "2026-10-29T20:43:28Z",
+      "completed_at": "2026-10-29T20:44:23Z",
+      "name": "Dependabot",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-29T20:43:29Z",
+          "completed_at": "2026-10-29T20:43:29Z"
+        },
+        {
+          "name": "Create job directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-29T20:43:29Z",
+          "completed_at": "2026-10-29T20:43:29Z"
+        },
+        {
+          "name": "Run Dependabot",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 3,
+          "started_at": "2026-10-29T20:43:29Z",
+          "completed_at": "2026-10-29T20:44:21Z"
+        },
+        {
+          "name": "Post Run Dependabot",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-29T20:44:21Z",
+          "completed_at": "2026-10-29T20:44:21Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-10-29T20:44:21Z",
+          "completed_at": "2026-10-29T20:44:21Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/check-runs/123720721847",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000017556,
+      "runner_name": "GitHub Actions 1000017556",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

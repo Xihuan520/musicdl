@@ -1,0 +1,74 @@
+[
+  {
+    "sha": "9e1c9f0292b4cdb063b88c0c401fce35c33355a3",
+    "node_id": "C_kwDOCEXdhtoAKDllMWM5ZjAyOTJiNGNkYjA2M2I4OGMwYzQwMWZjZTM1YzMzMzU1YTM",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/9e1c9f0292b4cdb063b88c0c401fce35c33355a3",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/9e1c9f0292b4cdb063b88c0c401fce35c33355a3",
+    "author": {
+      "name": "kmulemg",
+      "email": "kmulemg@users.noreply.github.com",
+      "date": "2026-08-18T07:08:20Z"
+    },
+    "committer": {
+      "name": "kmulemg",
+      "email": "kmulemg@users.noreply.github.com",
+      "date": "2026-08-18T07:08:20Z"
+    },
+    "tree": {
+      "sha": "5a3de8585ed368a5f83ae7ebe63127dbdd500719",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/5a3de8585ed368a5f83ae7ebe63127dbdd500719"
+    },
+    "message": "Fix AttributeError when Apple Music track has no lyrics\n\nWhen getlyrics() returns None, download_item.lyrics is None and\naccessing .synced raises AttributeError, silently failing the\nentire playlist.\n\nFix: add a None check so instrumental tracks parse with empty lyrics.",
+    "parents": [
+      {
+        "sha": "bd201c132731c8f1a215c2dab14a4ffbc2ffda85",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/bd201c132731c8f1a215c2dab14a4ffbc2ffda85",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/bd201c132731c8f1a215c2dab14a4ffbc2ffda85"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "1e842ebdb04f08d0f45d94c50361eeb548f7dd08",
+    "node_id": "C_kwDOCEXdhtoAKDFlODQyZWJkYjA0ZjA4ZDBmNDVkOTRjNTAzNjFlZWI1NDhmN2RkMDg",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/1e842ebdb04f08d0f45d94c50361eeb548f7dd08",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/1e842ebdb04f08d0f45d94c50361eeb548f7dd08",
+    "author": {
+      "name": "kmulemg",
+      "email": "kmulemg@users.noreply.github.com",
+      "date": "2026-08-18T09:58:14Z"
+    },
+    "committer": {
+      "name": "kmulemg",
+      "email": "kmulemg@users.noreply.github.com",
+      "date": "2026-08-18T09:58:14Z"
+    },
+    "tree": {
+      "sha": "499b0af8102ac2c7f398edc74c79273cc691143d",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/499b0af8102ac2c7f398edc74c79273cc691143d"
+    },
+    "message": "Use exact local patch syntax: guard with 'if download_item.lyrics else ''",
+    "parents": [
+      {
+        "sha": "9e1c9f0292b4cdb063b88c0c401fce35c33355a3",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/9e1c9f0292b4cdb063b88c0c401fce35c33355a3",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/9e1c9f0292b4cdb063b88c0c401fce35c33355a3"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

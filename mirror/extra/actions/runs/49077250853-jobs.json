@@ -1,0 +1,57 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 150963981964,
+      "run_id": 49077250853,
+      "workflow_name": "Permanently delete abusive Issues",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/runs/49077250853",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCEXdhs8AAAAjJieOjA",
+      "head_sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/jobs/150963981964",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/runs/49077250853/job/150963981964",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T06:33:31Z",
+      "started_at": "2026-12-13T06:33:33Z",
+      "completed_at": "2026-12-13T06:33:36Z",
+      "name": "moderate",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T06:33:34Z",
+          "completed_at": "2026-12-13T06:33:34Z"
+        },
+        {
+          "name": "Permanently delete abusive Issue content",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T06:33:34Z",
+          "completed_at": "2026-12-13T06:33:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T06:33:34Z",
+          "completed_at": "2026-12-13T06:33:34Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/check-runs/150963981964",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018306,
+      "runner_name": "GitHub Actions 1000018306",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": 45,
+  "title": "有人成功下载apple music alac的文件吗",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/45",
+  "createdAt": "2026-02-11T06:23:48Z",
+  "updatedAt": "2026-03-12T03:05:50Z",
+  "upvoteCount": 1,
+  "isAnswered": false,
+  "category": {
+    "name": "Q&A",
+    "slug": "q-a"
+  },
+  "author": {
+    "login": "CreateTheWorld123",
+    "url": "https://github.com/CreateTheWorld123"
+  },
+  "body": "？？？？",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 1
+  },
+  "comments_detail": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4A9Yk7",
+        "body": "https://musicdl.readthedocs.io/en/latest/Quickstart.html#apple-music-download",
+        "createdAt": "2026-03-12T03:05:50Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      }
+    ]
+  }
+}

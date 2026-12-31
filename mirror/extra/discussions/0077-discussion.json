@@ -1,0 +1,44 @@
+{
+  "number": 77,
+  "title": "Excuse me, but is there any way to remove the numbers at the end of a downloaded file",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/77",
+  "createdAt": "2026-05-25T05:35:17Z",
+  "updatedAt": "2026-05-26T02:16:30Z",
+  "upvoteCount": 1,
+  "isAnswered": true,
+  "category": {
+    "name": "Q&A",
+    "slug": "q-a"
+  },
+  "author": {
+    "login": "StudiedGuitar67",
+    "url": "https://github.com/StudiedGuitar67"
+  },
+  "body": " Excuse me again, but is there any way to remove the numbers at the end of a downloaded file so it doesn't look like this: song1234-24325435.m4a, mp3, flac, etc.",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 1
+  },
+  "comments_detail": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4BBCt6",
+        "body": "modify the song info object, `song_info._save_path = 'Your Prefer Path'`",
+        "createdAt": "2026-05-25T13:09:51Z",
+        "isAnswer": true,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      }
+    ]
+  }
+}

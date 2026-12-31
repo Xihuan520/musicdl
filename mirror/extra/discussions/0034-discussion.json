@@ -1,0 +1,28 @@
+{
+  "number": 34,
+  "title": "Welcome to musicdl Discussions!",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/34",
+  "createdAt": "2025-11-25T15:04:55Z",
+  "updatedAt": "2025-11-25T15:04:56Z",
+  "upvoteCount": 1,
+  "isAnswered": null,
+  "category": {
+    "name": "Announcements",
+    "slug": "announcements"
+  },
+  "author": {
+    "login": "CharlesPikachu",
+    "url": "https://github.com/CharlesPikachu"
+  },
+  "body": "## 👋 Welcome to musicdl Discussions!\r\n\r\n",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0
+  },
+  "comments_detail": {
+    "totalCount": 0,
+    "nodes": []
+  }
+}

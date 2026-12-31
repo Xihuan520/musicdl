@@ -1,0 +1,89 @@
+{
+  "number": 81,
+  "title": "关于MUSICDL在SODAmusic方面的优化",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/81",
+  "createdAt": "2026-06-24T02:58:12Z",
+  "updatedAt": "2026-07-08T18:47:07Z",
+  "upvoteCount": 1,
+  "isAnswered": null,
+  "category": {
+    "name": "Ideas",
+    "slug": "ideas"
+  },
+  "author": {
+    "login": "stoke2006",
+    "url": "https://github.com/stoke2006"
+  },
+  "body": "大佬，有几点改进建议：（因为扫你那个私人二维码VX拒绝添加了，只能在这里发了。）\r\n1.下载歌单音乐的实现。我试过用AI咨询，是可行的。\r\n2.因为下载的时候，默认没有COOKIES，没法下载完整音乐，但是如果可以增加COOKIES填入验证登录，有VIP会员的账户就可以下载完整了，这个是不是可以实现下？\r\n3.下载文件名乱码数字好多，能不能去掉那些乱码，只保留歌手-歌名，特别是日韩东南亚的歌曲字符支持全是乱码。\r\n4.希望首选下载还是MP3高音质比较好，如果必须M4A也行。\r\n5.现在SODA是非常主流的音乐APP了，希望重点围绕。\r\n谢谢大佬，支持大佬！",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 4
+  },
+  "comments_detail": {
+    "totalCount": 4,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4BCeub",
+        "body": "日韩东南亚的歌曲字符有问题是因为我强制gbk编码了，最新版本已经修复。改文件名格式你自己改下song info的save path格式，重新安装就好了。字节系算法比较“贵”，开源容易出问题，你可以找搞字节系算法的人定制。",
+        "createdAt": "2026-06-25T00:46:05Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      },
+      {
+        "id": "DC_kwDOCEXdhs4BCl1C",
+        "body": "汽水的算法好像都是黑产，估计作者是不会弄的，这项目好像关注度有点高，一堆二创的，虽然很多都是偷偷抄不引用，但是传播出去作者还是容易担责吧。",
+        "createdAt": "2026-06-27T18:52:26Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CreateTheWorld123",
+          "url": "https://github.com/CreateTheWorld123"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      },
+      {
+        "id": "DC_kwDOCEXdhs4BDAID",
+        "body": "实时上现在的实现就ok，只不过自己的vip账号抓包设置一下headers和cookies就行了",
+        "createdAt": "2026-07-07T19:43:21Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      },
+      {
+        "id": "DC_kwDOCEXdhs4BDDHQ",
+        "body": "汽水音乐cookies配置参考：https://musicdl.readthedocs.io/en/latest/Clients.html#sodamusicclient-built-in-premium-account",
+        "createdAt": "2026-07-08T18:47:07Z",
+        "isAnswer": false,
+        "upvoteCount": 1,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 0,
+          "nodes": []
+        }
+      }
+    ]
+  }
+}

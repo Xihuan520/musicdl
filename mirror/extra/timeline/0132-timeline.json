@@ -1,0 +1,74 @@
+[
+  {
+    "sha": "ddefc1e02d3e3b96f9d598cd077f0040fb4e8df4",
+    "node_id": "C_kwDOCEXdhtoAKGRkZWZjMWUwMmQzZTNiOTZmOWQ1OThjZDA3N2YwMDQwZmI0ZThkZjQ",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/ddefc1e02d3e3b96f9d598cd077f0040fb4e8df4",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/ddefc1e02d3e3b96f9d598cd077f0040fb4e8df4",
+    "author": {
+      "name": "inkCrazy",
+      "email": "12253453+inkCrazy@users.noreply.github.com",
+      "date": "2026-12-26T06:55:08Z"
+    },
+    "committer": {
+      "name": "inkCrazy",
+      "email": "12253453+inkCrazy@users.noreply.github.com",
+      "date": "2026-12-26T06:55:08Z"
+    },
+    "tree": {
+      "sha": "8674864d96937c788370db8aa5d3fc283fe73747",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/8674864d96937c788370db8aa5d3fc283fe73747"
+    },
+    "message": "netease: scope parser diagnostics and transient failure handling to a single GUI search",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "d504d5b36d937f64949377a91ab06e7841b3b89e",
+    "node_id": "C_kwDOCEXdhtoAKGQ1MDRkNWIzNmQ5MzdmNjQ5NDkzNzdhOTFhYjA2ZTc4NDFiM2I4OWU",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/d504d5b36d937f64949377a91ab06e7841b3b89e",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/d504d5b36d937f64949377a91ab06e7841b3b89e",
+    "author": {
+      "name": "inkCrazy",
+      "email": "12253453+inkCrazy@users.noreply.github.com",
+      "date": "2026-12-26T06:55:20Z"
+    },
+    "committer": {
+      "name": "inkCrazy",
+      "email": "12253453+inkCrazy@users.noreply.github.com",
+      "date": "2026-12-26T06:55:20Z"
+    },
+    "tree": {
+      "sha": "a6b42f1ebbb789afe9084ac3febe1ecab09e8ffa",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/a6b42f1ebbb789afe9084ac3febe1ecab09e8ffa"
+    },
+    "message": "Avoid shadowing QObject.event in the timing panel",
+    "parents": [
+      {
+        "sha": "ddefc1e02d3e3b96f9d598cd077f0040fb4e8df4",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/ddefc1e02d3e3b96f9d598cd077f0040fb4e8df4",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/ddefc1e02d3e3b96f9d598cd077f0040fb4e8df4"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

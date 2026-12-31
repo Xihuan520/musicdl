@@ -1,0 +1,142 @@
+[
+  {
+    "sha": "65e04c29c7b2c3c3249f1350e1abfe557049b3ed",
+    "node_id": "C_kwDOCEXdhtoAKDY1ZTA0YzI5YzdiMmMzYzMyNDlmMTM1MGUxYWJmZTU1NzA0OWIzZWQ",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/65e04c29c7b2c3c3249f1350e1abfe557049b3ed",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/65e04c29c7b2c3c3249f1350e1abfe557049b3ed",
+    "author": {
+      "name": "splwany",
+      "email": "zhenzidanspl@163.com",
+      "date": "2026-12-08T03:11:13Z"
+    },
+    "committer": {
+      "name": "splwany",
+      "email": "zhenzidanspl@163.com",
+      "date": "2026-12-08T03:11:13Z"
+    },
+    "tree": {
+      "sha": "e571efaa97b206e0d11e58e4b56488940cc41301",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/e571efaa97b206e0d11e58e4b56488940cc41301"
+    },
+    "message": "fix(web-player): keep search working with current musicdl releases\n\nmusicdl dropped the `progress_id` argument of the private `_search` method\n(`_search(keyword, search_url, request_overrides, song_infos, progress)` on\n2.13+). The web player still passed it, so every call raised TypeError and the\nbare `except: pass` swallowed it: the UI reported \"0 results\" for every\nkeyword, on every source, with nothing in the log.\n\nPass only the kwargs the installed signature accepts, and log the failure\ninstead of hiding it.",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "f3355bf83cce5daaf381f2ba3962f03752ffb063",
+    "node_id": "C_kwDOCEXdhtoAKGYzMzU1YmY4M2NjZTVkYWFmMzgxZjJiYTM5NjJmMDM3NTJmZmIwNjM",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/f3355bf83cce5daaf381f2ba3962f03752ffb063",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/f3355bf83cce5daaf381f2ba3962f03752ffb063",
+    "author": {
+      "name": "splwany",
+      "email": "zhenzidanspl@163.com",
+      "date": "2026-12-08T03:11:13Z"
+    },
+    "committer": {
+      "name": "splwany",
+      "email": "zhenzidanspl@163.com",
+      "date": "2026-12-08T03:11:13Z"
+    },
+    "tree": {
+      "sha": "4e678a6ed47115cd51bf71beaa363681c07e7933",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/4e678a6ed47115cd51bf71beaa363681c07e7933"
+    },
+    "message": "fix(web-player): let a new search cancel the one still running\n\nSearching used to lock the submit button until every source finished, and a\nslow source can hold the UI for PER_SOURCE_TIMEOUT (35s), so a typo meant\nwaiting through the whole search before searching again.\n\nNow a changed keyword cancels the running search and starts immediately:\n\n- every SSE search gets an `sid`; POST /api/search/cancel flips its cancel flag\n- the stream stops emitting once the flag is set, and a client disconnect sets\n  it too, so an abandoned search no longer produces a stray `done` event\n- the frontend closes the old EventSource, tells the server to cancel, and\n  ignores late events from superseded runs via a generation counter\n- the search button is locked only while the *same* keyword is still streaming,\n  so editing the input re-enables it right away",
+    "parents": [
+      {
+        "sha": "65e04c29c7b2c3c3249f1350e1abfe557049b3ed",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/65e04c29c7b2c3c3249f1350e1abfe557049b3ed",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/65e04c29c7b2c3c3249f1350e1abfe557049b3ed"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/comments/7509295800",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/pull/120#issuecomment-7509295800",
+    "issue_url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/120",
+    "id": 7509295800,
+    "node_id": "IC_kwDOCEXdhs8AAAABv5bCuA",
+    "user": {
+      "login": "Sube-py",
+      "id": 53138073,
+      "node_id": "MDQ6VXNlcjUzMTM4MDcz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/53138073?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Sube-py",
+      "html_url": "https://github.com/Sube-py",
+      "followers_url": "https://api.github.com/users/Sube-py/followers",
+      "following_url": "https://api.github.com/users/Sube-py/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Sube-py/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Sube-py/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Sube-py/subscriptions",
+      "organizations_url": "https://api.github.com/users/Sube-py/orgs",
+      "repos_url": "https://api.github.com/users/Sube-py/repos",
+      "events_url": "https://api.github.com/users/Sube-py/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Sube-py/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-12-08T07:15:48Z",
+    "updated_at": "2026-12-08T07:15:48Z",
+    "body": "Confirmed on a fresh clone of `master` (musicdl 2.14.2) — without this change every source silently reports `count: 0`.\n\n`client._search(..., progress_id=0)` raises:\n\n```\nTypeError: MiguMusicClient._search() got an unexpected keyword argument 'progress_id'\n```\n\nThe concrete clients (Migu / Netease / Kuwo / QQ) all define `_search(..., progress=None)`, while only `BaseMusicClient` declares `progress_id`, and the old `except Exception: pass` hid the mismatch completely.\n\nI verified the fix locally by dropping `progress_id=0`: Migu search for `周杰伦` returns 8 tracks in ~3.6s and `/api/search` streams normal `event: result` frames (e.g. 圣诞星, 我的地盘, 东风破). The `inspect.signature` filter here covers both older and newer builds, and the stderr logging is a good addition — this failure mode was invisible before.\n\nLGTM.\n",
+    "author_association": "NONE",
+    "reactions": {
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/issues/comments/7509295800/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null,
+    "event": "commented",
+    "actor": {
+      "login": "Sube-py",
+      "id": 53138073,
+      "node_id": "MDQ6VXNlcjUzMTM4MDcz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/53138073?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Sube-py",
+      "html_url": "https://github.com/Sube-py",
+      "followers_url": "https://api.github.com/users/Sube-py/followers",
+      "following_url": "https://api.github.com/users/Sube-py/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Sube-py/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Sube-py/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Sube-py/subscriptions",
+      "organizations_url": "https://api.github.com/users/Sube-py/orgs",
+      "repos_url": "https://api.github.com/users/Sube-py/repos",
+      "events_url": "https://api.github.com/users/Sube-py/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Sube-py/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  }
+]

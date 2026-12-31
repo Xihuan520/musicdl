@@ -1,0 +1,61 @@
+{
+  "number": 67,
+  "title": "TIDALMusicClient downloads m4a instead of flac",
+  "url": "https://github.com/CharlesPikachu/musicdl/discussions/67",
+  "createdAt": "2026-05-10T17:02:12Z",
+  "updatedAt": "2026-05-30T09:49:39Z",
+  "upvoteCount": 1,
+  "isAnswered": null,
+  "category": {
+    "name": "General",
+    "slug": "general"
+  },
+  "author": {
+    "login": "polcsa",
+    "url": "https://github.com/polcsa"
+  },
+  "body": "Hello,\r\nfirst of all, the tool is great, thank you very much!\r\nI haven't used it for a while, I just updated it.\r\nLast time I used it downloaded flac files from tidal, now it downloads m4a files.\r\nHas anything changed with Tidal?",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 1
+  },
+  "comments_detail": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "id": "DC_kwDOCEXdhs4BAW7F",
+        "body": "This change is due to the updated logic I implemented for determining the music file extension. The actual downloaded music files are exactly the same. However, if you prefer to have the .flac extension, I can add some special handling specifically for Tidal in the next release.",
+        "createdAt": "2026-05-10T17:16:41Z",
+        "isAnswer": false,
+        "upvoteCount": 2,
+        "author": {
+          "login": "CharlesPikachu",
+          "url": "https://github.com/CharlesPikachu"
+        },
+        "replies": {
+          "totalCount": 2,
+          "nodes": [
+            {
+              "id": "DC_kwDOCEXdhs4BAW8Y",
+              "body": "Wow, if it's not too much work, I would really appreciate it.",
+              "createdAt": "2026-05-10T17:30:07Z",
+              "author": {
+                "login": "polcsa"
+              }
+            },
+            {
+              "id": "DC_kwDOCEXdhs4BBN_S",
+              "body": "Thank you very much, the Flac download works.",
+              "createdAt": "2026-05-28T20:01:12Z",
+              "author": {
+                "login": "polcsa"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

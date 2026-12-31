@@ -1,0 +1,32 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 90629354191,
+      "run_id": 30467610170,
+      "workflow_name": "pip in /docs for setuptools - Update #1493524094",
+      "head_branch": "master",
+      "run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/runs/30467610170",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOCEXdhs8AAAAVGe4yzw",
+      "head_sha": "4bbf8a0b80c857e2920f80bd7f4f61fd6236718a",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/actions/jobs/90629354191",
+      "html_url": "https://github.com/CharlesPikachu/musicdl/actions/runs/30467610170/job/90629354191",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-07-29T15:47:42Z",
+      "started_at": "2026-07-29T15:47:44Z",
+      "completed_at": "2026-07-29T15:48:25Z",
+      "name": "Dependabot",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/CharlesPikachu/musicdl/check-runs/90629354191",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000014606,
+      "runner_name": "GitHub Actions 1000014606",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

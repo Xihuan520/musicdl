@@ -1,0 +1,38 @@
+[
+  {
+    "sha": "7dd01c738fd159f527e2026a96335e0d56461adf",
+    "node_id": "C_kwDOCEXdhtoAKDdkZDAxYzczOGZkMTU5ZjUyN2UyMDI2YTk2MzM1ZTBkNTY0NjFhZGY",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/7dd01c738fd159f527e2026a96335e0d56461adf",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/7dd01c738fd159f527e2026a96335e0d56461adf",
+    "author": {
+      "name": "CJstate",
+      "email": "142857225+CJstate@users.noreply.github.com",
+      "date": "2026-12-12T08:02:51Z"
+    },
+    "committer": {
+      "name": "CJstate",
+      "email": "142857225+CJstate@users.noreply.github.com",
+      "date": "2026-12-12T08:02:51Z"
+    },
+    "tree": {
+      "sha": "1cd5301c7aee467acb1aaabeb43474b21fea5a84",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/1cd5301c7aee467acb1aaabeb43474b21fea5a84"
+    },
+    "message": "fix(hls): allow downloads without a progress reporter\n\nHLSDownloader.download() documents progress=None as its default, but\ndownloadsegments() dereferenced progress unconditionally. Callers using\nthe documented default crashed with AttributeError before any segment\ncould be downloaded. Guard both progress updates so the default works.\n\nSigned-off-by: CJstate <142857225+CJstate@users.noreply.github.com>",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

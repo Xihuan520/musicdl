@@ -1,0 +1,38 @@
+[
+  {
+    "sha": "34e729ca9cf091383d1955ad2233ca9fe02c0139",
+    "node_id": "C_kwDOCEXdhtoAKDM0ZTcyOWNhOWNmMDkxMzgzZDE5NTVhZDIyMzNjYTlmZTAyYzAxMzk",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/34e729ca9cf091383d1955ad2233ca9fe02c0139",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/34e729ca9cf091383d1955ad2233ca9fe02c0139",
+    "author": {
+      "name": "benmirel",
+      "email": "125531317+benmirel@users.noreply.github.com",
+      "date": "2026-12-15T15:51:56Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-12-15T15:51:56Z"
+    },
+    "tree": {
+      "sha": "673b275ed316118c0e7387b968993f5a4398f6ba",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/673b275ed316118c0e7387b968993f5a4398f6ba"
+    },
+    "message": "Update LICENSE with new terms",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrIWIcCRC1aQ7uu5UhlAAA7OcQAFqkOW+9ZMlrTNZV5DIXnZQW\noRCpXGSP4dQPWJKwukqJmyKvTi+ePIKFvar0N6P2IyCxk8G4w7C66FH8f6LuBB5/\n1XIZM3fM8+I3cMfLZFCCKUrve8Bw+14sEJv/5jVA5VTwHGc8i0Pbi8m9TywYo/p/\n8TtX/y4BsQnuAHqDTItxfdvsyFHOaZWZhnn5N1hJDswZYJqrAKtIeQnsCxppldGv\nw6NLSxSw5JtasQZA1x01uSWGME0G760Uc1Ety+XaY95fpaKdhTsmuWE6rcpiuKEY\nwh6PorPRRCvr7ruaiOJicFL6efG9cJsRH76r7kHu7N7M4fibp58mys3w9Di8M7LB\nN8WFYtTTsahR/ixB7ZPwWBKzGUHZSKLObtBFyDYQ5nRQzQWo9vpPlxaKpGnzHN4R\nRPZznNWUg2W5RAt8HkuY+eu+U4FA02AkjECYkclJGq4JJVbMUomaP/AcEkT1pbE/\nd06owCWU2djFWMfbuthJk+RYTYmKrXPupAH7fLOACJfmaRerwgsUM0DH+nZ1xRi8\nCJENeZeoUNZr+9W8bUH9q4gaCij/UvWPvPzr3HWtyuylJxzWV0Y9iE0epfI3fImV\n3y2qr6L4JQphEnthWA2i1ozA61Z4FFBq/nYyBU0fb+tswcnM3T4L3wiGHkj49ODj\nqGCVNRIKZ9tsZtke0s+C\n=EuFM\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 673b275ed316118c0e7387b968993f5a4398f6ba\nparent e204b2e2c3592d577b8e8443a407a2819dc07882\nauthor benmirel <125531317+benmirel@users.noreply.github.com> 1797349916 +0200\ncommitter GitHub <noreply@github.com> 1797349916 +0200\n\nUpdate LICENSE with new terms",
+      "verified_at": "2026-12-15T15:51:56Z"
+    },
+    "event": "committed"
+  }
+]

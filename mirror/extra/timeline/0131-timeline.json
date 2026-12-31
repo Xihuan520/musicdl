@@ -1,0 +1,38 @@
+[
+  {
+    "sha": "7ea8c3d3dec7cf19827a7ecb1444c6c575b44c46",
+    "node_id": "C_kwDOCEXdhtoAKDdlYThjM2QzZGVjN2NmMTk4MjdhN2VjYjE0NDRjNmM1NzViNDRjNDY",
+    "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/7ea8c3d3dec7cf19827a7ecb1444c6c575b44c46",
+    "html_url": "https://github.com/CharlesPikachu/musicdl/commit/7ea8c3d3dec7cf19827a7ecb1444c6c575b44c46",
+    "author": {
+      "name": "inkCrazy",
+      "email": "12253453+inkCrazy@users.noreply.github.com",
+      "date": "2026-12-26T06:55:08Z"
+    },
+    "committer": {
+      "name": "inkCrazy",
+      "email": "12253453+inkCrazy@users.noreply.github.com",
+      "date": "2026-12-26T06:55:08Z"
+    },
+    "tree": {
+      "sha": "bb7664aef9cb1c6316f3e141f3c9fa49c58a3276",
+      "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/trees/bb7664aef9cb1c6316f3e141f3c9fa49c58a3276"
+    },
+    "message": "netease: support ID-filtered results and an optional Qt metadata preview",
+    "parents": [
+      {
+        "sha": "e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "url": "https://api.github.com/repos/CharlesPikachu/musicdl/git/commits/e204b2e2c3592d577b8e8443a407a2819dc07882",
+        "html_url": "https://github.com/CharlesPikachu/musicdl/commit/e204b2e2c3592d577b8e8443a407a2819dc07882"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

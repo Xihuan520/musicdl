@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/CharlesPikachu/musicdl
 - 镜像仓库：https://github.com/Xihuan520/musicdl
-- 归档生成时间（UTC）：2026-12-31 03:37:20
+- 归档生成时间（UTC）：2026-12-31 04:14:52
 - 归档原则：**只增不删**；完整保留分支、标签、PR 引用、Issue/PR 讨论、Release 附件、Wiki 与离线源码包。
 
 ## 归档内容
@@ -11,7 +11,7 @@
 - 协作记录：Issue 87 条、PR 32 条，评论/评审/文件/提交保存在 `mirror/issues`、`mirror/pulls`。
 - 抓取失败项：1（见 `mirror/metadata/failures.jsonl`，可重跑补齐）。
 - Release：上游每个 Release 的说明与原始附件；PyPI 历史发行包补档；每个标签的离线源码归档。
-- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-archive-*` 预发布 Release。
+- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-nightly-*` 预发布 Release（手工 `mirror-archive-*` Release 不受影响）。
 - Wiki：如上游存在 Wiki，已同步到本仓库 Wiki。
 - 附件中的图片/视频：尽力下载到 `mirror/attachments/`，清单见 `mirror/attachments/manifest.jsonl`。
 
@@ -113,3 +113,14 @@ PyPI 补档完整性另行核对：PyPI 官方 104 个版本共 208 个文件（
 | `mirror-archive-20261231` | 3 | 补齐版快照：46 个引用（含 `HEAD`，克隆后可直接检出 `master`）的 bundle + `mirror/` 全量元数据包 + `SHA256SUMS.txt` |
 
 验证过：`git clone musicdl-all-refs-20261231-full.bundle` 可正常检出 `b66f3b4`，44 个分支与 3 个标签齐全；元数据包解出 605 个文件，其中 405 个为 `extra/` 补齐内容。
+
+### 自动同步（已上线）
+
+- crontab：`17 3 * * * flock -n ~/mirror-automation/.cron.lock bash ~/mirror-automation/auto-sync.sh`（每日 03:17，保留用户其他 cron 条目）。
+- 运行目录 `~/mirror-automation`，日志 `~/mirror-logs/auto-sync-<UTC>.log`，结果 `~/mirror-logs/last-run.json`，失败追加 `~/mirror-logs/failures.jsonl`。
+- 归档 Release 使用独立命名空间 `mirror-nightly-<日期>`；手工建立的 `mirror-archive-*` Release 的说明与附件不再被自动流程改写。
+- 提交阶段遇到 `MIRROR.md` 冲突会自愈：`merge --abort` → 取远端为基线 → 重新 `meta`+`docs` 生成 → 再提交，绝不 force-push。
+- **守护进程托管**：本机 PID1 是 `dumb-init`、无 systemd，`service cron start` 因非 root 写 `/run/crond.pid` 失败；已改为把 `cron -f` 交给平台自带的 supervisord（`/runtime/vm_supervisor/services/musicdl-mirror-cron.conf`，`autorestart=true`），VM 重启后随 supervisord 自动拉起，`supervisorctl status musicdl-mirror-cron` 显示 RUNNING。
+- **开机自检**：crontab 内 `@reboot sleep 60 && boot-check.sh` 负责核对 cron 存活、crontab 条目、`gh` 授权、两个仓库可达性、磁盘余量，缺条目就重装（幂等）。
+- 实测证据：临时条目 `* * * * *` 于 2026-12-31T12:10:01CST 正常落日志，证明 cron 真实执行用户任务。
+- `MIRROR.md` 里 `<!-- MANUAL-APPEND-START -->` 之后的内容由人工维护，`docs` 阶段重新生成时会原样保留。

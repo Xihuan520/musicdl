@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/CharlesPikachu/musicdl
 - 镜像仓库：https://github.com/Xihuan520/musicdl
-- 归档生成时间（UTC）：2026-12-31 03:37:20
+- 归档生成时间（UTC）：2026-12-31 04:14:52
 - 归档原则：**只增不删**；完整保留分支、标签、PR 引用、Issue/PR 讨论、Release 附件、Wiki 与离线源码包。
 
 ## 归档内容
@@ -11,7 +11,7 @@
 - 协作记录：Issue 87 条、PR 32 条，评论/评审/文件/提交保存在 `mirror/issues`、`mirror/pulls`。
 - 抓取失败项：1（见 `mirror/metadata/failures.jsonl`，可重跑补齐）。
 - Release：上游每个 Release 的说明与原始附件；PyPI 历史发行包补档；每个标签的离线源码归档。
-- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-archive-*` 预发布 Release。
+- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-nightly-*` 预发布 Release（手工 `mirror-archive-*` Release 不受影响）。
 - Wiki：如上游存在 Wiki，已同步到本仓库 Wiki。
 - 附件中的图片/视频：尽力下载到 `mirror/attachments/`，清单见 `mirror/attachments/manifest.jsonl`。
 

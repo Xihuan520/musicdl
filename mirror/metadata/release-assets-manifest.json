@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:17:24.563159+00:00",
+  "generated_at": "2026-12-31T03:52:01.331256+00:00",
   "releases": 1,
   "assets": [
     {
@@ -31,12 +31,6 @@
       "name": "N_m3u8DL-RE_v0.6.0-beta.zip",
       "action": "skip",
       "sha256": "0f734181184db8a24ad36dcfd59a7a001f8e067cc23078ab1c8ff766823163d8"
-    },
-    {
-      "tag": "clitools",
-      "name": "mirror-source-clitools.tar.gz",
-      "action": "source",
-      "sha256": "d1a405c7c43affe73e753316268bd8bb5bcb88725079d5670f52d71f44bdb86a"
     }
   ],
   "pypi": [
@@ -44,1456 +38,1456 @@
       "version": "2.1.11",
       "name": "musicdl-2.1.11-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "79f2e0eda344cd9641c1df8114483dcdb909aab8c8fc2e068d51135fe45c759c"
     },
     {
       "version": "2.1.11",
       "name": "musicdl-2.1.11.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "92eb29894eb73fe7a0d67268ef250b7e4050ff80a34247332dc00590a209819d"
     },
     {
       "version": "2.1.4",
       "name": "musicdl-2.1.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a986259569d6d0738c0a6251d8d91abdf030a374296a0a570d728f7bdee1f66f"
     },
     {
       "version": "2.1.4",
       "name": "musicdl-2.1.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0d5453ad5b2564a1b8e545d76c0f5c89fbc72a21c36f7432ad944746658a94c2"
     },
     {
       "version": "2.1.5",
       "name": "musicdl-2.1.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a3126ece9939033b3de347ce4a7f5c139107a36f1c19098edfc32377643ee7ed"
     },
     {
       "version": "2.1.5",
       "name": "musicdl-2.1.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "29d4e0d36205be59d3311b290ca7341626169b191cb5bc494480ec9c99ca6335"
     },
     {
       "version": "2.1.6",
       "name": "musicdl-2.1.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "02a393e1cb7cbc8f9616d651a52f28bc5c277ba07afd776936a9672851b69399"
     },
     {
       "version": "2.1.6",
       "name": "musicdl-2.1.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "fbada05ecb398f22a16bd4a5187ba0943966975ae91ee65ab7f76bc50068b089"
     },
     {
       "version": "2.1.7",
       "name": "musicdl-2.1.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7e43c30d28157df98e6efa6f77896fc0f94d7ff810dd9109e24236a2bd0969c0"
     },
     {
       "version": "2.1.7",
       "name": "musicdl-2.1.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "e1c076c9e23970e95777de2ae2c29f4d585ef413df55e148e051290ee178067d"
     },
     {
       "version": "2.1.8",
       "name": "musicdl-2.1.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ea64dacc07cfaad6888fc3beba75e5517554d76d66bb437fda1fb3d5ea0d2e48"
     },
     {
       "version": "2.1.8",
       "name": "musicdl-2.1.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a2158168a5448163c466464967390bd9222d8fd163f3ea0bbb9b7635337f5e8e"
     },
     {
       "version": "2.1.9",
       "name": "musicdl-2.1.9-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b0e149c7ce754eb89a18bfe5ae588732d2f2770e75a822ecd76fe0caf6c7672c"
     },
     {
       "version": "2.1.9",
       "name": "musicdl-2.1.9.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "80669d6b6f35bec00acab538a9b3ccde23cabe1b2ba80d998e12010b9f5201be"
     },
     {
       "version": "2.10.0",
       "name": "musicdl-2.10.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "731c708d91f10e50bc1d91557b0857df013be15d882ab29663cb23aca4eaacfd"
     },
     {
       "version": "2.10.0",
       "name": "musicdl-2.10.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ea75fc625e64eebefdb4faf005d226276a0b018dbf7eef0412db11c170b23d73"
     },
     {
       "version": "2.10.1",
       "name": "musicdl-2.10.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "067a4242b4bedb367ee13731de9f6ba58d992348cfa5b5e115d82bdb0d70983c"
     },
     {
       "version": "2.10.1",
       "name": "musicdl-2.10.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "47dbe2ffa4fc6c079269e54d76b59b01902b934711e6f1e8ab283cd2fa65345e"
     },
     {
       "version": "2.10.2",
       "name": "musicdl-2.10.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "489bf4b0443220f54a99d7e696263c31e9555ea9f7d98cd50d7dde89ccbfa8e1"
     },
     {
       "version": "2.10.2",
       "name": "musicdl-2.10.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "8dcc4469df4eca3a429bbd694b4cb7808e1c885db19274dba7630a259e3ad164"
     },
     {
       "version": "2.11.0",
       "name": "musicdl-2.11.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1398c941fdd858cc086457cfa9505fcd0d7fdb67b002bf3da37f086126710dbd"
     },
     {
       "version": "2.11.0",
       "name": "musicdl-2.11.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "37c49d3bdf0f37f96fc2a14efb665fd3ed6d9674ba84e26ae924c83118c57a75"
     },
     {
       "version": "2.11.1",
       "name": "musicdl-2.11.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "287d55173c195a72aaaa65526c0794c367d99ec507c91832a1f8c9cea0071457"
     },
     {
       "version": "2.11.1",
       "name": "musicdl-2.11.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d5610858220dcb748e96aa3534ca7f00de371a16803c127f9f26154a2c6f83e9"
     },
     {
       "version": "2.11.10",
       "name": "musicdl-2.11.10-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d5596135a4055dce8e80294c40adb5b684ef0d80abdbd58189891404c40a78d1"
     },
     {
       "version": "2.11.10",
       "name": "musicdl-2.11.10.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a52c7329ba85e898fc12a6a5ae45fc4ad3a1649dd608b277f6b1dedb221efc1f"
     },
     {
       "version": "2.11.2",
       "name": "musicdl-2.11.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a4df561dc8a079f87405917893572a3b261fb7475665feb444c7ba5990b20e9e"
     },
     {
       "version": "2.11.2",
       "name": "musicdl-2.11.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "13f73745cf7d653a533a5f913178a38690e41de40ec844d60f74b7760e8e38ce"
     },
     {
       "version": "2.11.3",
       "name": "musicdl-2.11.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "3057d149f7d9c1907c53c6d7bfe079049c638d41d2fec4253f76f1b2c04cbfc7"
     },
     {
       "version": "2.11.3",
       "name": "musicdl-2.11.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "83b51d154f9594c1c8b5cffc30938f96f050768021d7af6b41b4f1d347c9e1fd"
     },
     {
       "version": "2.11.4",
       "name": "musicdl-2.11.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c4ed2d2412c86ab40799eb17b52b203b2cb11ca8ef5d476ee6899119d8e11ad2"
     },
     {
       "version": "2.11.4",
       "name": "musicdl-2.11.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "cfbcff647a4a94edfee5b74a9f17c92aa31933422511995b17395881b008a0ed"
     },
     {
       "version": "2.11.5",
       "name": "musicdl-2.11.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "be35389b8b6e17d576e7dc8377875e6874332c44a35f70b111e0d39d0356e5d9"
     },
     {
       "version": "2.11.5",
       "name": "musicdl-2.11.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5deb578d8783c550c8e6662afe28e2d2e42c62ad329d4efb6227a79235857f7c"
     },
     {
       "version": "2.11.6",
       "name": "musicdl-2.11.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "23da910b64d94d359e4fd1d2701d0b41e7d8eb55940ca92b4f24599bace2059f"
     },
     {
       "version": "2.11.6",
       "name": "musicdl-2.11.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "555a47296fabaab99e5af29689193c34368b1698e0eb7ccf7c86d6a5de2c5618"
     },
     {
       "version": "2.11.7",
       "name": "musicdl-2.11.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "47c92b48b3f9110265a370907e09e096785c7a82e0b3a8ab051c83885979bdc5"
     },
     {
       "version": "2.11.7",
       "name": "musicdl-2.11.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "bceb9d89a24572f4ccc920f17a920f4952cc7805f32c4d37bc61644ae11c678a"
     },
     {
       "version": "2.11.8",
       "name": "musicdl-2.11.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d261826844083d17921ffeb1998d13a32e0924340feb21dc8d3878a5b5acae60"
     },
     {
       "version": "2.11.8",
       "name": "musicdl-2.11.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "8418778031887e252227d49e8341a0fcde20cd24b471dc7a28924fb3d125e7b7"
     },
     {
       "version": "2.11.9",
       "name": "musicdl-2.11.9-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6bef5e7e20e34a35371db27022ab4cd43bca2151c4f8151f6123a91faace7654"
     },
     {
       "version": "2.11.9",
       "name": "musicdl-2.11.9.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f3dbf2e51d8df434bc3fee13fb3df81a613571ad855a72ddc70e145c128a698e"
     },
     {
       "version": "2.12.0",
       "name": "musicdl-2.12.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ddfee8ca9882779ed7bc382d786267c648f0e935951781e5bc8adae586513e34"
     },
     {
       "version": "2.12.0",
       "name": "musicdl-2.12.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "3ef83be5822331066c437f77a8f544a69f1abf1dc53f96800969e3862bf1264f"
     },
     {
       "version": "2.12.1",
       "name": "musicdl-2.12.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "12e6f51074571c777a58bdfe2efee95b7738c22f6028781111c806e9e0e6c047"
     },
     {
       "version": "2.12.1",
       "name": "musicdl-2.12.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b4381a35ee8a68db31f523257cd7fc3bbe4b5849f643dc6fb95db9641f34a654"
     },
     {
       "version": "2.12.2",
       "name": "musicdl-2.12.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "59cdd9cf84061f087118546c398755b4094059037205ef5d5b879a88f64499ce"
     },
     {
       "version": "2.12.2",
       "name": "musicdl-2.12.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0a195e98d993ff567fdb6afbbe3612ca503bd4ebb223d0c77e7d9f4b68dfc748"
     },
     {
       "version": "2.12.3",
       "name": "musicdl-2.12.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d010f6e7c2d1d2fc51732cb0e5fb41105ad5c7a0043549c2df6615a3ea3e03db"
     },
     {
       "version": "2.12.3",
       "name": "musicdl-2.12.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "3dc948306cb0ddc8c168900c87809452b13040278785876a20a529ee2f0f9e64"
     },
     {
       "version": "2.12.4",
       "name": "musicdl-2.12.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "48fdc15f38aef62279103bbab2df007018c86023b2f1bb734c69ad96ea4691bb"
     },
     {
       "version": "2.12.4",
       "name": "musicdl-2.12.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "42b8ce2265b15d3deac8bc59c7655dd4b31a024032d8a7a750efa3cd2209f345"
     },
     {
       "version": "2.12.5",
       "name": "musicdl-2.12.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "30f8efc42a660f4654ddd44b7e66cd119689ba780898b98e79133bf6acf85bc2"
     },
     {
       "version": "2.12.5",
       "name": "musicdl-2.12.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "45d997df8d270354c5b83f0064bc8cf4e8ceafd76c59a36e528a53d30da3954f"
     },
     {
       "version": "2.12.6",
       "name": "musicdl-2.12.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "14128097a585062edf0dd489b5ea3cf415f17865e09998aa09a2bbf5518a918e"
     },
     {
       "version": "2.12.6",
       "name": "musicdl-2.12.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "8440b79c10bf79b350b059fba76ed869374f2f0ddbb2cdd06517f6786771207d"
     },
     {
       "version": "2.12.7",
       "name": "musicdl-2.12.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b78436f3072148bd5e5fe1aa957dd346bd064c1ffe2b7b6a34a6e5c3005e2aab"
     },
     {
       "version": "2.12.7",
       "name": "musicdl-2.12.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5a6165c4ae75903c385078fe0fa5bffcff7e60c7300476b5e8be52c232c6b01c"
     },
     {
       "version": "2.12.8",
       "name": "musicdl-2.12.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "57c143fc025b651adf57eee07d059638f6b1f2b65e62a56f08c8e320e9307d2f"
     },
     {
       "version": "2.12.8",
       "name": "musicdl-2.12.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "662d728943747d05abfc30c01fdd6ff5d3f320d61a8b6a38837286545e4ee261"
     },
     {
       "version": "2.12.9",
       "name": "musicdl-2.12.9-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d09901c50a0866936723c799e5906ea15c63c4f02f5fba0ee18ff54871d77084"
     },
     {
       "version": "2.12.9",
       "name": "musicdl-2.12.9.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "4cf9b01c73e64e8da8a1b05440649bbfe9298d7a022928894e1f7a87b6062a66"
     },
     {
       "version": "2.13.0",
       "name": "musicdl-2.13.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0b4d7b6ae3c8531ae2f75114fa375451ebe643d4d3f639057a69f3cd05e9d2a0"
     },
     {
       "version": "2.13.0",
       "name": "musicdl-2.13.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "32c088a45c629bedfc91d7c945b5321b8ec204a850563bc50c67bfa6afdeb7fc"
     },
     {
       "version": "2.13.1",
       "name": "musicdl-2.13.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6b9d8fcc0f58624d43dbd0a954c7f43109447aa936d6d6f4e815056bfb251dc1"
     },
     {
       "version": "2.13.1",
       "name": "musicdl-2.13.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5bd4388679eaeebc52cb17aca7defc3be522aae935c5da2237d55fa11c3d9776"
     },
     {
       "version": "2.13.10",
       "name": "musicdl-2.13.10-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f7264b1f27e2c8668f0a1f52c6a5b1fcdcafbf425dc0edfa105ab82eec0bfd96"
     },
     {
       "version": "2.13.10",
       "name": "musicdl-2.13.10.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "210f720229784e821b0f5873449b9cf01cdf3fb220731855740bbcadea72bdbb"
     },
     {
       "version": "2.13.11",
       "name": "musicdl-2.13.11-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "46489aedccc463244d27ef731f9fda0b78713fea35da585d3daba7891e402f14"
     },
     {
       "version": "2.13.11",
       "name": "musicdl-2.13.11.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "507d7e13570e86f2a362d569fd583910fd6db02697d0eff658a3bc08abdd46ce"
     },
     {
       "version": "2.13.2",
       "name": "musicdl-2.13.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "22c4d16e263999420f2619b2fc831be837af688eb1fb75bbfd4e0f5dddfc7e24"
     },
     {
       "version": "2.13.2",
       "name": "musicdl-2.13.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "52e8f536efe58d7406fb51ee14a99a91ca605da50d8fc795926fe4fe23285373"
     },
     {
       "version": "2.13.3",
       "name": "musicdl-2.13.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6351353f48f5c3d11355b4ba379fe79f2ca1a27559f4e8c751427ca8929535a9"
     },
     {
       "version": "2.13.3",
       "name": "musicdl-2.13.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "731fe4f0642c69031099d32d5993fee14d151cb4ab7d8b4b0a9ad6128551de0d"
     },
     {
       "version": "2.13.4",
       "name": "musicdl-2.13.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c6b181a81e1014fe2cd54aed32dc64e179fe486c08d15f16343c73656af359c0"
     },
     {
       "version": "2.13.4",
       "name": "musicdl-2.13.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1554f927b83dbd8d1147b16cb371cb27205aa225d1d9a5113656ebc8dd1cf2b2"
     },
     {
       "version": "2.13.5",
       "name": "musicdl-2.13.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ee6982742318e3e4ed68b63254abd5d9994978849626ed867205473ea782fcbe"
     },
     {
       "version": "2.13.5",
       "name": "musicdl-2.13.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d522716bf5a28c99eef016bc87a1682d82da14e9a4de4763c97270a33ef86d64"
     },
     {
       "version": "2.13.6",
       "name": "musicdl-2.13.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "501be2af53f7da7e3fd3f8aa273121ad5f83b0ec40df4729c1e12fc05fb63ea3"
     },
     {
       "version": "2.13.6",
       "name": "musicdl-2.13.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "bdee108aededb130b3efde30ad104d1d39c81580b372532d5e6f0fbd717f6c50"
     },
     {
       "version": "2.13.7",
       "name": "musicdl-2.13.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "caa877abe945a9b099e272c47709b0b50f443e16b86bd32ebf4183aea038cc56"
     },
     {
       "version": "2.13.7",
       "name": "musicdl-2.13.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1d934cc4fae6b96063070c3f5726d1f7c25fd91d538dffe1c736ba5164ff453c"
     },
     {
       "version": "2.13.8",
       "name": "musicdl-2.13.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7944655a2b0d2189e18ac6173cb4b7d5d51cec0e518d809b451f442f82168f08"
     },
     {
       "version": "2.13.8",
       "name": "musicdl-2.13.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "493fd836a798ecad25e7bf1f0629b1fba6aed2f8f736149a3f6fab87398a413c"
     },
     {
       "version": "2.13.9",
       "name": "musicdl-2.13.9-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c0733712c0b99bb8ece84824a5e4b105503a1637298da4709a5bba96b05ee444"
     },
     {
       "version": "2.13.9",
       "name": "musicdl-2.13.9.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "72af7fd6eef5d42371fbbb42d6ccbf27eb93a98e246dbd94cb509d36412bdf33"
     },
     {
       "version": "2.14.0",
       "name": "musicdl-2.14.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0e4732331deebb02c7ec61379df83f8ef7556ad15d45429704a594ef3dd688c1"
     },
     {
       "version": "2.14.0",
       "name": "musicdl-2.14.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "03ebed5e6ec4d98f6d4a10964cf2eead2890756b6072229624139acc07b2cded"
     },
     {
       "version": "2.14.1",
       "name": "musicdl-2.14.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "90f735a39d38372910285e241d3b050d9e26331515ab46f41dc24d35003ef9c7"
     },
     {
       "version": "2.14.1",
       "name": "musicdl-2.14.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2104bc7222404f7d6557b8fb171a39f0ddcc79ae6eeebeab5159c7cb29e830a4"
     },
     {
       "version": "2.14.2",
       "name": "musicdl-2.14.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "cc373ca485d03271f0960eeb5ff99102c6008121fd670497e2d87589ac583838"
     },
     {
       "version": "2.14.2",
       "name": "musicdl-2.14.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "74d4b78c26bc2445d5d4d06902c4fed6b49645e8fb721935d2569f24294ff1e1"
     },
     {
       "version": "2.2.0",
       "name": "musicdl-2.2.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f8581518c427ab8e4799011c4f0bcd022e061d46c8d2970ea156253e21adb486"
     },
     {
       "version": "2.2.0",
       "name": "musicdl-2.2.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6812c31bf401fd80cb9874f7cad0e33661ce7a262e74428b24ba93917f6739b0"
     },
     {
       "version": "2.2.1",
       "name": "musicdl-2.2.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "30a61ef283db08c137b9bd950b33ede1708e6cbfdd38ce7db2c03b60e831f182"
     },
     {
       "version": "2.2.1",
       "name": "musicdl-2.2.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "440462549b0c61f408b6b1db57d9afa627a22ef3d12299c6be8338bb075aabff"
     },
     {
       "version": "2.2.2",
       "name": "musicdl-2.2.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5ba8eb246919e7113873d0e857fb5ad429a1e4cf639045f675bb23acc93c5ecb"
     },
     {
       "version": "2.2.2",
       "name": "musicdl-2.2.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0b7e6e9d61ce7bf0c4381e7a432355a92d4decd777d761835aff5785e2607e2b"
     },
     {
       "version": "2.2.3",
       "name": "musicdl-2.2.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ee8ec7739f1df374bfd82748d231b118aa14de73ac58a3994de3995e0a7e460e"
     },
     {
       "version": "2.2.3",
       "name": "musicdl-2.2.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "01a10097240a707b07907fd54c344c780f8ad6237b355062a5c6800fbe02a225"
     },
     {
       "version": "2.2.4",
       "name": "musicdl-2.2.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "8e04780ec5b82ad4ae7894bbd335db9c9a88fe47fee37664f8b0876bd0b59d30"
     },
     {
       "version": "2.2.4",
       "name": "musicdl-2.2.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f42273ee6785efaa93935d9dd9885b2dcd654bf1080eb9cffc08f95c18d39872"
     },
     {
       "version": "2.2.5",
       "name": "musicdl-2.2.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "61ea24779a7c7cf8ea96ec4cbb5f288bef9bed7f343818de1a9d8f297e46c27a"
     },
     {
       "version": "2.2.5",
       "name": "musicdl-2.2.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7f6068431a567ff588afcfcd6471f7d6e191ed1508e305180108b5b3a1f61139"
     },
     {
       "version": "2.2.6",
       "name": "musicdl-2.2.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "9a4609aab0db986a744498d0d7a5706470168cfd024ea68954ff47f9642c2a3c"
     },
     {
       "version": "2.2.6",
       "name": "musicdl-2.2.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5143e9ddae70d5cb05a8c111cf1db351e3e50a66c7539786c8328f7c68217ecf"
     },
     {
       "version": "2.2.7",
       "name": "musicdl-2.2.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d21e9e475bd98576524306973d94d0addaf9c572c9be067d57024dae85b46087"
     },
     {
       "version": "2.2.7",
       "name": "musicdl-2.2.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1591e623f257e9e509fe24c569c2e399ffba7cab95141dc7610243d49af5f621"
     },
     {
       "version": "2.2.8",
       "name": "musicdl-2.2.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "188803bde485269a944b87375515088de1c90d760daa6cd5009c345bf2ed8b21"
     },
     {
       "version": "2.2.8",
       "name": "musicdl-2.2.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "aebbbedc831337f1d78be7028c4a280763be8b7348049808b44e5ddb7582478d"
     },
     {
       "version": "2.3.0",
       "name": "musicdl-2.3.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ee0ec33adf2fff1d3f6640d0ccc82c6a3e04e82bc75433ff7df38899dbce5a1d"
     },
     {
       "version": "2.3.0",
       "name": "musicdl-2.3.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1b2a180de5c7fc213aed4f7bc9a6d38db29ed557ed76d9976d34b1615b4befb6"
     },
     {
       "version": "2.3.1",
       "name": "musicdl-2.3.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "156e12e7fc861fd902c3e45ce684b404c64378edbd214523ee990993cf0db0da"
     },
     {
       "version": "2.3.1",
       "name": "musicdl-2.3.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5e54cd15c1a849ac68e1c598673db88ce8a7950c813f519b17c3cfca565c4f77"
     },
     {
       "version": "2.3.2",
       "name": "musicdl-2.3.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "eb6930d6f579412d9f87a73625379a74ef50d72da90c3653e55df02ae8f57bf2"
     },
     {
       "version": "2.3.2",
       "name": "musicdl-2.3.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b179a786df81e05e2bba0f9e5ef0a4f2123eea45061555f4283837f800861291"
     },
     {
       "version": "2.3.3",
       "name": "musicdl-2.3.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "3107c73529a913b570ed4e8bae241bd8b86fb33c23088ede3c9aa54c3a684a1b"
     },
     {
       "version": "2.3.3",
       "name": "musicdl-2.3.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1122344d8683b8a0fd2371992aa68183f91bc476b921e18e317f0f5f125e3f96"
     },
     {
       "version": "2.3.4",
       "name": "musicdl-2.3.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "50189ffb7239f9836706de6ee9180c11676e100255c03082745343f2638b5739"
     },
     {
       "version": "2.3.4",
       "name": "musicdl-2.3.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "8182a5ca6ddd1d80869f644b992da58707f018abb8f03a685c955df96b37ebf6"
     },
     {
       "version": "2.3.5",
       "name": "musicdl-2.3.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "bb2c80cf23227a377f0185cbc819a4d3a90edae578377225be0a2961103d82d6"
     },
     {
       "version": "2.3.5",
       "name": "musicdl-2.3.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1e2e39aec52626cda82bad19ff4252aa23f726f412bb3ba3564e3fa78fc89bcd"
     },
     {
       "version": "2.3.6",
       "name": "musicdl-2.3.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a8e56e7093a9698e86080049e060381210c6f326a925188380e2c3e785a6fea8"
     },
     {
       "version": "2.3.6",
       "name": "musicdl-2.3.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "83d363171b996548c1fb4e39bb15dd54da866f25023470ccd1f133c5f1770dd3"
     },
     {
       "version": "2.4.0",
       "name": "musicdl-2.4.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "39de4bac75d45d2693d661d63bb49d7d44f0919c809caa5fbeb8a64d4e56a213"
     },
     {
       "version": "2.4.0",
       "name": "musicdl-2.4.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "09e9b5d013f9a99dc02161c43b911176fb55fbd011750cd8fef71aa46adabcc9"
     },
     {
       "version": "2.4.1",
       "name": "musicdl-2.4.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2fd75492ae6a394d56c9727c811c4ecadd6ab80f0ce8ff6a1aea065e12bdf5fa"
     },
     {
       "version": "2.4.1",
       "name": "musicdl-2.4.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "37e1edc461708353f331b7d77d1d043326fbebb039051e7c87e1065e3ee23bf1"
     },
     {
       "version": "2.4.2",
       "name": "musicdl-2.4.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c35e37fa1b78b4d7b24cb2e3665a46425c6db84a3976e719730e4b5052dc7f28"
     },
     {
       "version": "2.4.2",
       "name": "musicdl-2.4.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "d77bdd3fe3641c400a866a344600074c8032f1928386a80890c2b148cd6fdebe"
     },
     {
       "version": "2.4.3",
       "name": "musicdl-2.4.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "140f0ccd74ef6d066a9742279bb58f2f299c6ecf5aec12423e4a0caeb900fb80"
     },
     {
       "version": "2.4.3",
       "name": "musicdl-2.4.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "244b5b29be2402715e24c803560a897a59b6820d156e9aad13f999c5303a28a9"
     },
     {
       "version": "2.4.4",
       "name": "musicdl-2.4.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "fd9e08f7df2c649ed3e1d1acede1f134b14ad3b307738f65f067bbf0f565e63f"
     },
     {
       "version": "2.4.4",
       "name": "musicdl-2.4.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "83ccb1c8dcd7be118774fffe79fece6df9b9b904884fb67bb4a5c3b98442e024"
     },
     {
       "version": "2.4.5",
       "name": "musicdl-2.4.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1455c03d4305c76ee2a58cef33969200ef988c137a2faccc0339e02e23f83ca8"
     },
     {
       "version": "2.4.5",
       "name": "musicdl-2.4.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "9a344fb9293dc95bd2bb8179d91b8b33636aed14d4b28af4a219b3f18ca3de97"
     },
     {
       "version": "2.4.6",
       "name": "musicdl-2.4.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "94401ed68d1a13900606110976897793c97d7b88910257d529339c9fe80cebc8"
     },
     {
       "version": "2.4.6",
       "name": "musicdl-2.4.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c6c3d65cf4b4a4a8eba1031113a03c7eedcfd43ea1b0f741fb218eb9f5cd2c59"
     },
     {
       "version": "2.5.0",
       "name": "musicdl-2.5.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "219c6fc94d90fa6792cc1d360591384d0a726705e9853455297f2a0ae6827e70"
     },
     {
       "version": "2.5.0",
       "name": "musicdl-2.5.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "9fdd3a3d66fc7170d230a21f5050f50789f1774ef667361144aca3b18c23f221"
     },
     {
       "version": "2.6.0",
       "name": "musicdl-2.6.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2253c2b60ae54fa1302a950ccb1ae97d2a709c7748ea6d02a52d475a2b897a7a"
     },
     {
       "version": "2.6.0",
       "name": "musicdl-2.6.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2e35dbba6e87548e3dfaf9cc6a4d4439886cff598326f310bd9ada5171a6c611"
     },
     {
       "version": "2.6.1",
       "name": "musicdl-2.6.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "3b51eb21b714b27085d92bf53c18000c040ddb22530a05d66500bec6a29360c5"
     },
     {
       "version": "2.6.1",
       "name": "musicdl-2.6.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c8121130d6d5516fc0a083f782739bd5ecb8489f89ca44cf0312c645cc340d0c"
     },
     {
       "version": "2.6.2",
       "name": "musicdl-2.6.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b9133df4005a98dba598955e25080f171eb851c5ed242ec601cbccd4e6782f51"
     },
     {
       "version": "2.6.2",
       "name": "musicdl-2.6.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "8f0434a624260cff09fffff23b53d52fb336f5c71344fb173d68da1f7debb90e"
     },
     {
       "version": "2.7.0",
       "name": "musicdl-2.7.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "642e5993cdab0b80f2c1e48d7fe8ac3dbf330510770fdc02f37319bbac954c62"
     },
     {
       "version": "2.7.0",
       "name": "musicdl-2.7.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "bcb4122b1eaef8021c7c7d8bf03a7c86342fe09fb0d60f456007bcc42eeff66b"
     },
     {
       "version": "2.7.1",
       "name": "musicdl-2.7.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0f28606e6f6c984801385afa6e80bef7a07b4cac172b5ad4d56b6a543b167060"
     },
     {
       "version": "2.7.1",
       "name": "musicdl-2.7.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "a9cdb0a074398781ed7f0b18feb4de8ade87b6b9be8e61d0a9f850625e16dfc8"
     },
     {
       "version": "2.7.2",
       "name": "musicdl-2.7.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "9ae60871cc4cf19945527fd4cbe5c77981df66e7f48f1052363386c50752f0ed"
     },
     {
       "version": "2.7.2",
       "name": "musicdl-2.7.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2729e9393777d66c0269a3c32a4e16e6ff965f8e55e620448e7cf49353e65a1c"
     },
     {
       "version": "2.7.3",
       "name": "musicdl-2.7.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c72c50ceac0f16cacd15623baaabb7485197b108223d5b49fa35fd6a72a5305c"
     },
     {
       "version": "2.7.3",
       "name": "musicdl-2.7.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "afb20b993ae14e92c08d34f6868600959a1d08b26f936ec18fc33874ad589a78"
     },
     {
       "version": "2.7.4",
       "name": "musicdl-2.7.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "54a1f20f636e7229833d7655c8b42ebbc803ca4c4dd2c9391b74e1657ca6c501"
     },
     {
       "version": "2.7.4",
       "name": "musicdl-2.7.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "9f995bb4bb694814eee608a86366ad8011fce104c46ce7c6a4e69148670473d6"
     },
     {
       "version": "2.7.5",
       "name": "musicdl-2.7.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "db5a31ea4105f396a5f538d64171300c94bd938aebc4fa577a82e7fe092a2f58"
     },
     {
       "version": "2.7.5",
       "name": "musicdl-2.7.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "e62903845cb5874b834335ce30ffd63299356978206f8aad359eac41be475620"
     },
     {
       "version": "2.7.6",
       "name": "musicdl-2.7.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2975a269f14f28baf87b94ee3f1645758b215882e0efd3b8d6ea9c79f61cca5a"
     },
     {
       "version": "2.7.6",
       "name": "musicdl-2.7.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "4383dcf8e736e0426256c9d1da186c9da538ec394ea4b6a78c65f42d0fdb23a9"
     },
     {
       "version": "2.8.0",
       "name": "musicdl-2.8.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f281a15a7656087e665f36f4d4a60d5014c140e9908313c13bdf2d0108769e1b"
     },
     {
       "version": "2.8.0",
       "name": "musicdl-2.8.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "39c9029446002ce0c84cd628ec5ad72d6d0666e920a5c70a7464f51dac8db024"
     },
     {
       "version": "2.8.1",
       "name": "musicdl-2.8.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7db7b46266597521f3571c3bf224482e493c8e02d6cdc0b6ef84c80c06adbfa9"
     },
     {
       "version": "2.8.1",
       "name": "musicdl-2.8.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "57c602df0d094ffde0f60b9f52edd8d03cc9624fb282fae53d5eb6ff868219eb"
     },
     {
       "version": "2.8.10",
       "name": "musicdl-2.8.10-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7dfc12428363a086a9807260ca43a2fce86cab8c9ed170d24d8bea07ddeef20d"
     },
     {
       "version": "2.8.10",
       "name": "musicdl-2.8.10.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c5174bf69c8bee8a5055e8ccd635d12733f417daf33470340e5f0be040495f59"
     },
     {
       "version": "2.8.11",
       "name": "musicdl-2.8.11-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5633f692728e12821e6b4df0c21a2f40e8dbbb5af27b64e0e934816c2c3a4481"
     },
     {
       "version": "2.8.11",
       "name": "musicdl-2.8.11.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b36604ae70116d4556a838aa688a84b4d8757b1aaea6b9b1409ad946d00782f7"
     },
     {
       "version": "2.8.12",
       "name": "musicdl-2.8.12-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2ff398e211d06a990ffbd1da89abc8eba3c11f6244ec5b05a84e97f1270b1929"
     },
     {
       "version": "2.8.12",
       "name": "musicdl-2.8.12.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "afd1202e62d8a297b3fc19b6791b4ad8fe3c11dd88104d943ef88c8dce8c639f"
     },
     {
       "version": "2.8.2",
       "name": "musicdl-2.8.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "220291c31123582bf975eca311c1c3b3649478fc8b2e6d173d153e40a73ced36"
     },
     {
       "version": "2.8.2",
       "name": "musicdl-2.8.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f4783785e200ccbcc83f5fa0436a4eae110dbca0b72358f0678f932919ed5815"
     },
     {
       "version": "2.8.3",
       "name": "musicdl-2.8.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b60a7d9b676875f3c8bd0c951faefaf57ae47e7507ca8be6fdfd99786099e4be"
     },
     {
       "version": "2.8.3",
       "name": "musicdl-2.8.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ba5583b9e88c4f1d4cd8628b6c1e3f7358b25685c8201dc3d636c98d816e2a7e"
     },
     {
       "version": "2.8.4",
       "name": "musicdl-2.8.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "bb22c00a24c423537615bb5ea1fd808835794d9e73bc995b6f9c128bf7fde5f5"
     },
     {
       "version": "2.8.4",
       "name": "musicdl-2.8.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "77e9700271ccff8fc060113ccc653c07f24c4ecb01b11bf76419f9aeecd37209"
     },
     {
       "version": "2.8.5",
       "name": "musicdl-2.8.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5d344f2fa36c55c4eed732a2a9cfd7000a4ef6c0b47487b1166b782277f796d5"
     },
     {
       "version": "2.8.5",
       "name": "musicdl-2.8.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "aafc4218efa3936ae335dcea2c94c07dfca922c66e58313e724fa132e2553eba"
     },
     {
       "version": "2.8.6",
       "name": "musicdl-2.8.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f113ed920a661d620402c9899fbeaeecef3788edb02aea747efccda04cdb8acc"
     },
     {
       "version": "2.8.6",
       "name": "musicdl-2.8.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "dd1531b29ef4f8a346655381d6c8c02bd56262a25d562da1261ddc6dde267389"
     },
     {
       "version": "2.8.7",
       "name": "musicdl-2.8.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0107e3d32ed83f52244e8144a69d83c62678650b0b354ad1485c235baaee9a53"
     },
     {
       "version": "2.8.7",
       "name": "musicdl-2.8.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "44c8dbf93485ad03b55049b652c665988d8c8c28597f9b4ff2261a0839abf727"
     },
     {
       "version": "2.8.8",
       "name": "musicdl-2.8.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b1e06e20ddc79865ba801bf48b7d632092f55397df5f839ad83dc041fda3db05"
     },
     {
       "version": "2.8.8",
       "name": "musicdl-2.8.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "e147b03b43074b3646864fe872810e5f440bb59cb20d6ac155023a28b42b9cbe"
     },
     {
       "version": "2.8.9",
       "name": "musicdl-2.8.9-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "80c736846070d496309ef51c5a38fa5884883083f826e91b49e34daaaec55e32"
     },
     {
       "version": "2.8.9",
       "name": "musicdl-2.8.9.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7dbd876db59873ed890bcc45ef8b54468a1b27074dcbb3720ecdb46e368713d7"
     },
     {
       "version": "2.9.0",
       "name": "musicdl-2.9.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "7607842ed48fa7d1a0ee95c4706c5a713b53752dc09ec8eccfe75e95351fa180"
     },
     {
       "version": "2.9.0",
       "name": "musicdl-2.9.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "2075159fe065426b1ca415a48f55fd060f993b5800275867d38f53f62922fb66"
     },
     {
       "version": "2.9.1",
       "name": "musicdl-2.9.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "bb917fbbe7ce12dd8e7b5f74b91e540f3c6f3ef5c87d67cf340c7c32351e1ce6"
     },
     {
       "version": "2.9.1",
       "name": "musicdl-2.9.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "c9b4c550982ea89b7a062c40cbe365233a34cae761fe74b666b0249ce08816f7"
     },
     {
       "version": "2.9.10",
       "name": "musicdl-2.9.10-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "ee8f52291585bc0c8804442c449a254183f861f489caeed1171532285657c8cd"
     },
     {
       "version": "2.9.10",
       "name": "musicdl-2.9.10.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "550f55e09fbfd97b97048f3b796622565193d878da32a215cb0674651bd0c08f"
     },
     {
       "version": "2.9.2",
       "name": "musicdl-2.9.2-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "22feceaae35e1be4b41f93a2c4fdafcb2d43f5f0e251e2c2bca4defa6439e56f"
     },
     {
       "version": "2.9.2",
       "name": "musicdl-2.9.2.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f3c6ce403e0d4bcfa93c1e4d522e3683de9776bef9a4ffdf94e32e51ceaa7c9e"
     },
     {
       "version": "2.9.3",
       "name": "musicdl-2.9.3-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b727d4f99fc7f4825aa90e23ef36ea6abfba3a7f8918a99054820fc1151a59bf"
     },
     {
       "version": "2.9.3",
       "name": "musicdl-2.9.3.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "db7524bbf29f3ae303c8c10786e981935972a2f51d925c0ec7ed60722293c33e"
     },
     {
       "version": "2.9.4",
       "name": "musicdl-2.9.4-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "f01c2601cde92ff608d4aafc3b8159df28f4c50a951bc23d25634abb03ab9626"
     },
     {
       "version": "2.9.4",
       "name": "musicdl-2.9.4.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6a573214212edcd2fd0f4308ab24441e44e1f3319777d13178a66e875741a022"
     },
     {
       "version": "2.9.5",
       "name": "musicdl-2.9.5-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "17520783051b7d2458080563319fc5c7a7800f2877836a668243e3003a91059f"
     },
     {
       "version": "2.9.5",
       "name": "musicdl-2.9.5.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "3b9620ef9ccf57e51cac0ffb5a7d65f8abf584307dec5db0c762ba95d2a9c7da"
     },
     {
       "version": "2.9.6",
       "name": "musicdl-2.9.6-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "1cc4e6346418702538013800746d292cfbad0f0133fc2c5ff304b7b39e261eb0"
     },
     {
       "version": "2.9.6",
       "name": "musicdl-2.9.6.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "b87728b8d824ed23e4497232ecdfebb7f26d692e312df182cca839eb97793f08"
     },
     {
       "version": "2.9.7",
       "name": "musicdl-2.9.7-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "389ead9b1017c9bcdfaa3f73b839aab395c35b01f3f3824cc9be9b0574c03cda"
     },
     {
       "version": "2.9.7",
       "name": "musicdl-2.9.7.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "109481502d60536bd3e59a1377065e566f95178fb285eb2f0ee102a83fbaa7a6"
     },
     {
       "version": "2.9.8",
       "name": "musicdl-2.9.8-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "0dbb09dd9242f4ec5f5784bd6df67efb2971c5af7e1113b1b2ba8cd89645fe37"
     },
     {
       "version": "2.9.8",
       "name": "musicdl-2.9.8.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6bcce198e1204b21e176f2e1c71d43732052b9191ee45c6f5ee474380a6900c9"
     },
     {
       "version": "2.9.9",
       "name": "musicdl-2.9.9-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "5a93bdabd2e98c487d4d1775b3323cab04e9a6bcb0731b12787145b70c698f87"
     },
     {
       "version": "2.9.9",
       "name": "musicdl-2.9.9.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-archive-20261231",
       "sha256": "6bfcb0185d9daef329f3d4348baf847f56d12aa9c9e53508541dcdaa12f3b904"
     }
   ]

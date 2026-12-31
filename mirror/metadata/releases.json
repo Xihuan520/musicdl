@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 9829534,
         "digest": "sha256:e161ecf6db216eb74cf607c23a66cbbf34a7724a2397a9acf9e52807bea8e042",
-        "download_count": 6568,
+        "download_count": 6576,
         "created_at": "2025-12-17T07:38:06Z",
         "updated_at": "2025-12-17T07:38:15Z",
         "browser_download_url": "https://github.com/CharlesPikachu/musicdl/releases/download/clitools/amdecrypt-v0.0.1.zip"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 36853530,
         "digest": "sha256:ba4db70b5755303954932f87c77d3ec0acf55798b02bc5be1d9355c9bb5711f4",
-        "download_count": 4318,
+        "download_count": 4325,
         "created_at": "2026-02-04T16:26:45Z",
         "updated_at": "2026-02-04T16:26:52Z",
         "browser_download_url": "https://github.com/CharlesPikachu/musicdl/releases/download/clitools/Bento4-v1.6.0-641.zip"
@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 363489007,
         "digest": "sha256:4980148101c26560c0ef111a9924e10fd8b3e2a3ec7e62676d5ae47e80420bd1",
-        "download_count": 3931,
+        "download_count": 3936,
         "created_at": "2026-02-05T13:06:53Z",
         "updated_at": "2026-02-05T13:07:24Z",
         "browser_download_url": "https://github.com/CharlesPikachu/musicdl/releases/download/clitools/nodejs_v24.13.0.zip"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 88943861,
         "digest": "sha256:3fc1360d48aa389ce5a599522addcab778edd653352ec26dfbda782db138dac4",
-        "download_count": 2562,
+        "download_count": 2564,
         "created_at": "2026-02-05T12:40:57Z",
         "updated_at": "2026-02-05T12:41:07Z",
         "browser_download_url": "https://github.com/CharlesPikachu/musicdl/releases/download/clitools/N_m3u8DL-RE_v0.5.1-beta.zip"
@@ -212,7 +212,7 @@
         "state": "uploaded",
         "size": 55094094,
         "digest": "sha256:0f734181184db8a24ad36dcfd59a7a001f8e067cc23078ab1c8ff766823163d8",
-        "download_count": 3863,
+        "download_count": 3867,
         "created_at": "2026-09-03T16:57:39Z",
         "updated_at": "2026-09-03T16:58:12Z",
         "browser_download_url": "https://github.com/CharlesPikachu/musicdl/releases/download/clitools/N_m3u8DL-RE_v0.6.0-beta.zip"

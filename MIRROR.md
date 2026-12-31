@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/CharlesPikachu/musicdl
 - 镜像仓库：https://github.com/Xihuan520/musicdl
-- 归档生成时间（UTC）：2026-12-30 16:58:02
+- 归档生成时间（UTC）：2026-12-31 03:37:20
 - 归档原则：**只增不删**；完整保留分支、标签、PR 引用、Issue/PR 讨论、Release 附件、Wiki 与离线源码包。
 
 ## 归档内容

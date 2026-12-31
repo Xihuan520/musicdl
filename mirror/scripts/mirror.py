@@ -391,10 +391,27 @@ def cmd_docs(cfg):
     lines.append("- 镜像新增的提交仅包含 `mirror/` 归档数据、`MIRROR.md` 与自动化脚本，不修改上游源码历史。")
     lines.append("- 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。\n")
     text = "\n".join(lines)
-    (cfg["work"] / "MIRROR.md").write_text(text, encoding="utf-8")
-    root.mkdir(parents=True, exist_ok=True)
-    (root / "MIRROR.md").write_text(text, encoding="utf-8")
-    log("docs written")
+    # 人工追加的复核/补齐记录必须保留：生成内容之后用标记分隔，重新生成时把旧标记及其后内容原样接回。
+    MARK = "<!-- MANUAL-APPEND-START -->"
+    targets = [cfg["work"] / "MIRROR.md", root / "MIRROR.md"]
+    tail = ""
+    for t in targets:
+        if t.exists():
+            try:
+                old = t.read_text(encoding="utf-8")
+            except Exception:
+                continue
+            if MARK in old:
+                tail = old.split(MARK, 1)[1]
+                break
+    if tail:
+        text = text + "\n" + MARK + tail
+    else:
+        text = text + "\n" + MARK + "\n"
+    for t in targets:
+        t.parent.mkdir(parents=True, exist_ok=True)
+        t.write_text(text, encoding="utf-8")
+    log("docs written (manual appendix preserved)" if tail else "docs written")
 
 
 # ---------------- Release / 附件 / PyPI / 源码 ----------------

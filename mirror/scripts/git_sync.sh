@@ -78,21 +78,24 @@ do_refs(){
     n=$(echo "$r" | sed -E 's#^refs/pull/([0-9]+)/(head|merge)$#\1 \2#')
     set -- $n; num="$1"; kind="$2"
     if [ "$kind" = "head" ]; then dst="refs/heads/pr/${num}"; else dst="refs/heads/pr/${num}-merge"; fi
-    refspecs+=("${r}:${dst}")
+    # 只对镜像自建的 pr/* 分支使用 +（上游会重新生成 merge 引用，指针会前进）；
+    # master/tags 一律不加 +，永不覆盖。
+    refspecs+=("+${r}:${dst}")
   done < <(git --git-dir="$BARE" for-each-ref --format='%(refname)' refs/pull)
 
   if [ "${#refspecs[@]}" -gt 0 ]; then
-    log "push ${#refspecs[@]} PR refs"
-    # 分批，避免命令行过长；同名引用已存在时 git 会跳过/报错，均不强制。
+    log "push ${#refspecs[@]} PR refs (force only pr/* branches)"
+    # 分批，避免命令行过长；pr/* 允许强制更新（上游 merge 引用会被重新生成），
+    # 更新前后的 SHA 由 git 的 forced update 输出留痕。
     local i=0 batch=()
     for spec in "${refspecs[@]}"; do
       batch+=("$spec"); i=$((i+1))
       if [ $i -ge 20 ]; then
-        git --git-dir="$BARE" push target "${batch[@]}" 2>&1 | grep -E '\[new|error|reject|failed' | tail -8 || true
+        git --git-dir="$BARE" push target "${batch[@]}" 2>&1 | grep -E '\[new|forced update|error|reject|failed' | tail -8 || true
         batch=(); i=0
       fi
     done
-    [ "${#batch[@]}" -gt 0 ] && git --git-dir="$BARE" push target "${batch[@]}" 2>&1 | grep -E '\[new|error|reject|failed' | tail -8 || true
+    [ "${#batch[@]}" -gt 0 ] && git --git-dir="$BARE" push target "${batch[@]}" 2>&1 | grep -E '\[new|forced update|error|reject|failed' | tail -8 || true
   fi
 
   # 工作克隆（用于提交归档文档）

@@ -1,17 +1,8 @@
 {
   "upstream": "CharlesPikachu/musicdl",
-  "archived_at": "2026-12-30T16:58:01.540884+00:00",
+  "archived_at": "2026-12-31T03:37:18.170375+00:00",
   "threads": 119,
   "issues": 87,
   "pulls": 32,
-  "failures": 1,
-  "comments": 188,
-  "discussions": 11,
-  "discussion_comments": 10,
-  "actions_runs": 135,
-  "actions_workflows": 4,
-  "forks_listed": 1169,
-  "timeline_events": 693,
-  "attachments": 40,
-  "note": "2026-12-31 补齐 discussions/actions/timeline/forks/probes 后更新"
+  "failures": 1
 }

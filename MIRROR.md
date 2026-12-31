@@ -113,3 +113,11 @@ PyPI 补档完整性另行核对：PyPI 官方 104 个版本共 208 个文件（
 | `mirror-archive-20261231` | 3 | 补齐版快照：46 个引用（含 `HEAD`，克隆后可直接检出 `master`）的 bundle + `mirror/` 全量元数据包 + `SHA256SUMS.txt` |
 
 验证过：`git clone musicdl-all-refs-20261231-full.bundle` 可正常检出 `b66f3b4`，44 个分支与 3 个标签齐全；元数据包解出 605 个文件，其中 405 个为 `extra/` 补齐内容。
+
+### 自动同步（已上线）
+
+- crontab：`17 3 * * * flock -n ~/mirror-automation/.cron.lock bash ~/mirror-automation/auto-sync.sh`（每日 03:17，保留用户其他 cron 条目）。
+- 运行目录 `~/mirror-automation`，日志 `~/mirror-logs/auto-sync-<UTC>.log`，结果 `~/mirror-logs/last-run.json`，失败追加 `~/mirror-logs/failures.jsonl`。
+- 归档 Release 使用独立命名空间 `mirror-nightly-<日期>`；手工建立的 `mirror-archive-*` Release 的说明与附件不再被自动流程改写。
+- 提交阶段遇到 `MIRROR.md` 冲突会自愈：`merge --abort` → 取远端为基线 → 重新 `meta`+`docs` 生成 → 再提交，绝不 force-push。
+- `MIRROR.md` 里 `<!-- MANUAL-APPEND-START -->` 之后的内容由人工维护，`docs` 阶段重新生成时会原样保留。

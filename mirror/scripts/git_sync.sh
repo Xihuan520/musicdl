@@ -107,6 +107,13 @@ do_refs(){
   git -C "$WORK" remote add target "$TGT_URL"
   git -C "$WORK" fetch target 2>&1 | tail -2 || true
   git -C "$WORK" checkout "$BRANCH" 2>&1 | tail -2 || true
+  # 预同步：先把工作树快进到远端最新，再生成文档，避免“本地生成版 vs 远端手工版”冲突。
+  if git -C "$WORK" rev-parse -q --verify "target/$BRANCH" >/dev/null 2>&1; then
+    git -C "$WORK" merge --no-edit "target/$BRANCH" >/dev/null 2>&1 || {
+      git -C "$WORK" merge --abort 2>/dev/null || true
+      log "pre-sync merge conflict; will resolve in commit stage"
+    }
+  fi
 }
 
 do_commit(){
@@ -114,8 +121,16 @@ do_commit(){
   git -C "$WORK" fetch target "$BRANCH" 2>&1 | tail -2 || true
   # 本地若有已提交内容而远端有新提交，做普通合并（不强制、不删历史）。
   if git -C "$WORK" rev-parse --verify "target/$BRANCH" >/dev/null 2>&1; then
-    git -C "$WORK" merge --no-edit "target/$BRANCH" 2>&1 | tail -3 || \
-      log "merge had conflicts; generated files can be regenerated, continuing"
+    if ! git -C "$WORK" merge --no-edit "target/$BRANCH" 2>&1 | tail -3; then
+      log "merge conflict: reset local tree to remote and regenerate (本地文件可再生，远端不动)"
+      git -C "$WORK" merge --abort 2>/dev/null || true
+      git -C "$WORK" reset --hard "target/$BRANCH" 2>&1 | tail -2
+      local PY="${PY:-python3}"
+      "$PY" "$BASE_DIR/mirror.py" meta --up "$UP_OWNER/$UP_REPO" --tgt "$TGT_OWNER/$TGT_REPO" \
+        --repo "$UP_REPO" --dir "$DIR" >>"$DIR/logs/resync-$(date -u +%Y%m%dT%H%M%SZ).log" 2>&1 || true
+      "$PY" "$BASE_DIR/mirror.py" docs --up "$UP_OWNER/$UP_REPO" --tgt "$TGT_OWNER/$TGT_REPO" \
+        --repo "$UP_REPO" --dir "$DIR" >>"$DIR/logs/resync-$(date -u +%Y%m%dT%H%M%SZ).log" 2>&1 || true
+    fi
   fi
 
   mkdir -p "$WORK/mirror/scripts"

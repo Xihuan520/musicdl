@@ -22,7 +22,9 @@ import urllib.request, urllib.error
 
 DATE = datetime.now(timezone.utc).strftime("%Y%m%d")
 RUNSTAMP = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
-ARCHIVE_TAG = f"mirror-archive-{DATE}"
+# 归档 Release 使用独立命名空间，避免与手工建立的 mirror-archive-<date> Release 撞车：
+# 每次运行一个 mirror-nightly-<日期>，同名则复用它（只追加，不改动手工 Release 的说明与附件）。
+ARCHIVE_TAG = f"mirror-nightly-{DATE}"
 MIRROR_MARK = "<!-- mirror-footer: v1 -->"
 
 ARCHIVE_TITLE = f"镜像离线归档 {DATE}"
@@ -369,7 +371,7 @@ def cmd_docs(cfg):
         if stats.get("failures"):
             lines.append(f"- 抓取失败项：{stats['failures']}（见 `mirror/metadata/failures.jsonl`，可重跑补齐）。")
     lines.append("- Release：上游每个 Release 的说明与原始附件；PyPI 历史发行包补档；每个标签的离线源码归档。")
-    lines.append("- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-archive-*` 预发布 Release。")
+    lines.append("- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-nightly-*` 预发布 Release（手工 `mirror-archive-*` Release 不受影响）。")
     lines.append("- Wiki：如上游存在 Wiki，已同步到本仓库 Wiki。")
     lines.append("- 附件中的图片/视频：尽力下载到 `mirror/attachments/`，清单见 `mirror/attachments/manifest.jsonl`。\n")
     lines.append("## 目录说明\n")

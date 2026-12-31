@@ -25,6 +25,8 @@ RUNSTAMP = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
 # 归档 Release 使用独立命名空间，避免与手工建立的 mirror-archive-<date> Release 撞车：
 # 每次运行一个 mirror-nightly-<日期>，同名则复用它（只追加，不改动手工 Release 的说明与附件）。
 ARCHIVE_TAG = f"mirror-nightly-{DATE}"
+# PyPI 历史发行包回填放在固定 Release，避免每日 nightly 重复堆 200+ 文件把仓库撑大
+PYPI_TAG = "pypi-backfill"
 MIRROR_MARK = "<!-- mirror-footer: v1 -->"
 
 ARCHIVE_TITLE = f"镜像离线归档 {DATE}"
@@ -597,6 +599,12 @@ def cmd_releases(cfg):
             save_json(cfg["meta"] / "metadata" / "pypi.json", pypi)
             pdir = assets_dir / "_pypi"
             pdir.mkdir(parents=True, exist_ok=True)
+            # 收集本仓库所有 Release 的资产名→大小，用于全局幂等跳过（避免重复上传）
+            remote_index = {}
+            for r in gh_paged(f"repos/{tgt}/releases") or []:
+                for a in r.get("assets", []):
+                    remote_index[a["name"]] = a.get("size")
+            log(f"    remote asset index: {len(remote_index)}")
             for ver, files in sorted(pypi.get("releases", {}).items()):
                 for f in files:
                     fname = f["filename"]; url = f["url"]; size = f.get("size")
@@ -627,14 +635,19 @@ def cmd_releases(cfg):
                                 action = "uploaded-prefixed"
                         else:
                             action = "uploaded"
+                    elif fname in remote_index and remote_index.get(fname) == fp.stat().st_size:
+                        action = "already-present-skip"
+                        target_tag = PYPI_TAG
                     else:
                         action = "archive-release"
-                        target_tag = ARCHIVE_TAG
+                        target_tag = PYPI_TAG
                     if action in ("uploaded", "uploaded-prefixed", "archive-release"):
-                        if target_tag == ARCHIVE_TAG:
-                            ensure_release(tgt, ARCHIVE_TAG, ARCHIVE_TITLE,
-                                           ARCHIVE_BODY.format(repo=cfg["repo"], date=DATE),
-                                           prerelease=True, meta_dir=cfg["meta"])
+                        if target_tag == PYPI_TAG:
+                            ensure_release(tgt, PYPI_TAG,
+                                           "PyPI 历史发行包回填",
+                                           f"`{cfg.get('pypi')}` 上游 PyPI 全量历史发行包（whl/tar.gz）补齐，"
+                                           "上游 GitHub Release 未提供对应附件时集中存放于此；同名同大小自动跳过，只增不删。",
+                                           prerelease=False, meta_dir=cfg["meta"])
                         else:
                             ensure_release(tgt, target_tag,
                                            f"Release {target_tag}",

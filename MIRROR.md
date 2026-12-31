@@ -77,3 +77,37 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - `mirror-scripts/`：手工六阶段脚本（01 克隆推送 → 02 附件续传 → 03 归档 → 04 校验补抓 → 05 打包 → 06 发版），可单独重跑任一阶段。
 
 两套均为幂等、只增不删：附件上传统一 `--clobber`（同名覆盖、异名保留），没有删除过任何历史附件或分支。
+
+---
+
+## 补齐记录：此前缺失的四类内容（2026-12-31）
+
+上一轮复核后，对上游还存在的接口做了一次穷举探测，补齐了四类此前没有归档的内容，全部放在 `mirror/extra/`：
+
+| 内容 | 数量 | 位置 | 说明 |
+|---|---|---|---|
+| Discussions | 11 条（含 10 条评论、5 条回复） | `mirror/extra/discussions/` + `discussions-index.json` | REST 无端点，走 GraphQL `discussions(first:20)` 分页 + 逐条 `discussion(number:)` 取评论；单次查询合并 comments/replies 会触发 `MAX_NODE_LIMIT_EXCEEDED`，故拆成两步 |
+| Actions 运行记录 | 135 次运行 / 4 个 workflow | `mirror/extra/actions/` | 运行列表 + 每次运行的 jobs 与 artifacts（artifacts 总计 0，上游未上传产物） |
+| 线程时间线 | 119 条线程 / 693 个事件 | `mirror/extra/timeline/` | 含 committed 224、commented 188、closed 93、labeled 51、referenced 46、subscribed 19、mentioned 17、renamed 12 等；这是 `/events` 300 条上限之外的正确历史来源 |
+| Fork 列表 | 1169 个 | `mirror/extra/forks.json` | `forks_count` 显示 1184，差额为已删除/转私有/失效的 fork；API 翻到最后一页（69 条）自然结束，不是截断 |
+
+接口探测结论记录在 `mirror/extra/probes.json`：
+
+- 提交评论（`/comments`）0 条、安全公告 0 条、Deployments 0、Environments 0；
+- Packages：REST 返回 404，上游未发布包；
+- Projects V2：token 缺 `read:project` scope，GraphQL 被拒（`INSUFFICIENT_SCOPES`），属于权限限制而非上游无数据，需换带该 scope 的 token 才能补；
+- Wiki：`musicdl.wiki.git` 两次探测均 404，`has_wiki=true` 但从未建页面，无可迁内容。
+
+PyPI 补档完整性另行核对：PyPI 官方 104 个版本共 208 个文件（whl + tar.gz），与 `mirror-archive-20261230` Release 中 208 个同名文件**逐一对应，缺失 0**（多出的 2 个是元数据包，非 PyPI 文件）。
+
+`mirror/STATS.json` 已同步为：线程 119、评论 188、Discussions 11、Actions 运行 135、时间线事件 693、Fork 1169、附件 40。
+
+### 离线快照 Release
+
+| Release | 附件 | 用途 |
+|---|---|---|
+| `clitools` | 11 | 上游 5 个原始附件 + 6 个归档包（全引用 bundle、裸仓库、源码快照、元数据、标签源码） |
+| `mirror-archive-20261230` | 215 | PyPI 104 个版本 208 个文件 + 2 份 bundle + 2 份元数据包 + 校验 |
+| `mirror-archive-20261231` | 3 | 补齐版快照：46 个引用（含 `HEAD`，克隆后可直接检出 `master`）的 bundle + `mirror/` 全量元数据包 + `SHA256SUMS.txt` |
+
+验证过：`git clone musicdl-all-refs-20261231-full.bundle` 可正常检出 `b66f3b4`，44 个分支与 3 个标签齐全；元数据包解出 605 个文件，其中 405 个为 `extra/` 补齐内容。

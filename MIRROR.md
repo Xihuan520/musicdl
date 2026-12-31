@@ -44,6 +44,15 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
 
 <!-- MANUAL-APPEND-START -->
+### 归档与回填的 Release 划分（2026-12-31 定稿）
+
+- `mirror-archive-<日期>`：**手工**建立的完整离线快照（bundle + 元数据包 + PyPI 全量 + 校验值）。自动化流程不再写入、不改说明、不删附件。
+- `mirror-nightly-<日期>`：**自动**每日运行的产物（当日 bundle、元数据包、校验值）。同日多次运行复用同一个 tag，只追加。
+- `pypi-backfill`：PyPI 历史发行包统一回填位；运行前先取本仓库全部 Release 的「资产名→大小」索引，同名同大小即 `already-present-skip`，因此日常运行不会重复上传（实测 208 个 PyPI 文件全部跳过，releases 阶段 3 秒完成，早期需 25 分钟以上）。
+
+### 曾误判的"缺口"：Projects V2
+
+token 无 `read:project` scope，GraphQL `projectsV2` 报 `INSUFFICIENT_SCOPES`；但用 `web_fetch` 打开上游 `…/projects` 网页，显示 Open 0 (0) / Closed 0 (0) —— **上游本就没有项目板**，此项不是缺失（注意：`curl` 抓该页面返回 HTTP 400，必须用网页渲染抓取）。
 
 ---
 

@@ -120,4 +120,7 @@ PyPI 补档完整性另行核对：PyPI 官方 104 个版本共 208 个文件（
 - 运行目录 `~/mirror-automation`，日志 `~/mirror-logs/auto-sync-<UTC>.log`，结果 `~/mirror-logs/last-run.json`，失败追加 `~/mirror-logs/failures.jsonl`。
 - 归档 Release 使用独立命名空间 `mirror-nightly-<日期>`；手工建立的 `mirror-archive-*` Release 的说明与附件不再被自动流程改写。
 - 提交阶段遇到 `MIRROR.md` 冲突会自愈：`merge --abort` → 取远端为基线 → 重新 `meta`+`docs` 生成 → 再提交，绝不 force-push。
+- **守护进程托管**：本机 PID1 是 `dumb-init`、无 systemd，`service cron start` 因非 root 写 `/run/crond.pid` 失败；已改为把 `cron -f` 交给平台自带的 supervisord（`/runtime/vm_supervisor/services/musicdl-mirror-cron.conf`，`autorestart=true`），VM 重启后随 supervisord 自动拉起，`supervisorctl status musicdl-mirror-cron` 显示 RUNNING。
+- **开机自检**：crontab 内 `@reboot sleep 60 && boot-check.sh` 负责核对 cron 存活、crontab 条目、`gh` 授权、两个仓库可达性、磁盘余量，缺条目就重装（幂等）。
+- 实测证据：临时条目 `* * * * *` 于 2026-12-31T12:10:01CST 正常落日志，证明 cron 真实执行用户任务。
 - `MIRROR.md` 里 `<!-- MANUAL-APPEND-START -->` 之后的内容由人工维护，`docs` 阶段重新生成时会原样保留。
